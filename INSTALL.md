@@ -56,6 +56,8 @@ escolha o agente em agents/<dominio>/_INDEX.md
 
 > Skills do repo podem ir para `~/.claude/skills/` (uma pasta por skill, com `SKILL.md`).
 
+> **DevSquad já instalada neste projeto:** os 9 agentes `devsquad-*` estão em `.claude/agents/`, então qualquer sessão do Claude Code aberta neste repositório já os enxerga. Comece pelo `devsquad-lead`, que orquestra os demais. Ao alterar um agente em `agents/dev/claude/devsquad-*/`, copie de novo para `.claude/agents/`.
+
 ---
 
 ## Codex
