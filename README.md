@@ -1,6 +1,6 @@
 # agentstookit
 
-Coleção de **376 agentes** e dezenas de skills prontas para as plataformas **Hermes**, **Codex** e **Claude** — organizados por **domínio de conhecimento**, com um diretório autocontido por agente.
+Coleção de **403 agentes** e dezenas de skills prontas para as plataformas **Hermes**, **Codex** e **Claude** — organizados por **domínio de conhecimento**, com um diretório autocontido por agente.
 
 > Exemplos de prompts prontos para cada domínio: **[PROMPTS.md](PROMPTS.md)** · Como instalar: **[INSTALL.md](INSTALL.md)**
 
@@ -9,7 +9,7 @@ Coleção de **376 agentes** e dezenas de skills prontas para as plataformas **H
 | Domínio | O que tem | Quando usar |
 |---|---|---|
 | **[juridico](agents/juridico/_INDEX.md)** | Banca jurídica com 55 especialidades do Direito brasileiro (juris-tributario, juris-penal, juris-lgpd, juris-ia, juris-master...) | Análise técnica de questão jurídica, minuta de peça, parecer, segunda opinião de tese. Use `juris-master` para orquestrar a banca ou chame a especialidade direto |
-| **[dev](agents/dev/_INDEX.md)** | Squads completas (devsquad-*: prd-writer, lead, po, architect, backend, frontend, qa, security, devsecops, reviewer, strategy), arquitetos (solution, java, dotnet), seniores (java, python, dotnet), Linux/Ubuntu, segurança de código | Construir feature end-to-end, revisar arquitetura, code review, diagnóstico de infra, capacitação (aws-tutor) |
+| **[dev](agents/dev/_INDEX.md)** | Squads completas (productsquad-*: discovery, mercado, marca, UX, marketing e PRD validado que alimenta a DevSquad; devsquad-*: prd-writer, lead, po, architect, backend, frontend, qa, security, devsecops, reviewer, strategy), arquitetos (solution, java, dotnet), seniores (java, python, dotnet), Linux/Ubuntu, segurança de código | Construir feature end-to-end, revisar arquitetura, code review, diagnóstico de infra, capacitação (aws-tutor) |
 | **[saude](agents/saude/_INDEX.md)** | Banca multidisciplinar: clínico geral, cardiologista, endocrinologista, nutrólogo, ortopedista, psiquiatra, preparador físico, fisioterapeuta + `saude-master` | Interpretar exames, plano de treino/dieta, segunda opinião médica antes de consulta. **Não substitui profissional da saúde** |
 | **[finance](agents/finance/_INDEX.md)** | Orçamento, quitação de dívidas, FinOps de IA, CFO pessoal | Controlar gastos, planejar pagamento de dívidas, auditar custo de LLM/agentes |
 | **[negocios](agents/negocios/_INDEX.md)** | Carreira e RH (hr-tech-senior, salarios-glassdoor), produto, transformação digital, operações (sindico-virtual, viagem corporativa) | Negociação salarial, dossiê de empresa antes de entrevista, plano de produto, rotina de condomínio |
