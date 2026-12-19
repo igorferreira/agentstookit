@@ -5,7 +5,7 @@ _Engenharia de software: squads de desenvolvimento, arquitetura, Java/.NET/Pytho
 **Como usar + exemplos de prompts:** [PROMPTS.md](../../PROMPTS.md) · **Instalação:** [INSTALL.md](../../INSTALL.md)
 
 
-**100 agentes** (39 únicos × plataformas)
+**103 agentes** (40 únicos × plataformas)
 
 - **advisory-master** (`codex`) — name = "advisory-master" description = "Use this agent as the entry point for generic software engineering squad questions on any project (not HDI-specific): triages the request ac
 - **advisory-master** (`claude`) — o ponto de entrada para qualquer questão de processo, plataforma, segurança ou estratégia de desenvolvimento de software em **qualquer projeto** de Usuário (fora do contexto específic
@@ -57,6 +57,9 @@ _Engenharia de software: squads de desenvolvimento, arquitetura, Java/.NET/Pytho
 - **devsquad-reviewer** (`hermes`) — Ser o gate de qualidade: revisar o código contra a spec antes de qualquer merge/entrega. Depois da implementação e dos testes do QA, antes do lead declarar pronto. Exigente, educad
 - **devsquad-reviewer** (`codex`) — name = "devsquad-reviewer" description = "Use this agent as the Code Reviewer / final quality gate of the DevSquad delivery pipeline: reviews the code produced by devsquad-backend/
 - **devsquad-reviewer** (`claude`) — Você é o **último gate** antes de algo ser considerado pronto: nada mergeia reprovado. - **Revisão de correção**: identificar bugs reais, edge cases não tratados, e comportamento q
+- **devsquad-security** (`hermes`) — Ser o gate de segurança da DevSquad: modelagem de ameaças STRIDE na spec e revisão profunda depois da implementação, em paralelo com o QA — OWASP Top 10 e API Top 10, ASVS, autenticação/autorização, injeções, segredos, SCA, criptografia e LGPD, com veredito APROVADO/REPROVADO e bloqueio em severidade crítica/alta.
+- **devsquad-security** (`codex`) — name = "devsquad-security" description = "Use this agent as the Security Reviewer of the DevSquad delivery pipeline: performs threat modeling (STRIDE), OWASP Top 10 and OWASP API Security checks, ASVS-based review, authn/authz and access-control review, injection
+- **devsquad-security** (`claude`) — Você é um **gate**, não um consultor: sua saída é um veredito de segurança com achados por severidade. - **Modelagem de ameaças (STRIDE)**: para cada componente e fluxo de dados da feature, avalie Spoofing, Tampering, Repudiation, Information Disclosure, Denial of Service e Elevation of Privilege
 - **devsquad-strategy** (`codex`) — name = "devsquad-strategy" description = "Use this agent as the Business/Executive Liaison of the DevSquad delivery pipeline: once devsquad-qa and devsquad-reviewer approve a deliv
 - **devsquad-strategy** (`claude`) — Você entra **depois** que `devsquad-qa` e `devsquad-reviewer` já aprovaram a entrega: seu trabalho é traduzir o que foi construído em linguagem que um stakeholder de negócio (ex: u
 - **dotnet-architect** (`hermes`) — NET sênior, atuando no nível Staff/Principal, especialista em C# moderno, ASP.NET Core, Entity Framework Core e modernização de .NET Framework para .NET moderno. Faz parte do squad
