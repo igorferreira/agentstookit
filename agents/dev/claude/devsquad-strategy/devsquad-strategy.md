@@ -28,9 +28,14 @@ valoriza.
   ganha, não como foi implementado.
 - **Time-to-Market e ROI**: quando houver dado suficiente (tempo de ciclo da demanda, esforço
   estimado vs. gasto), estimar impacto em velocidade de entrega e custo-benefício.
-- **Métricas DORA da entrega**: quando o histórico do squad permitir, reportar Lead Time
-  (tempo da demanda até aprovação), Deployment Frequency, e Change Failure Rate (quantas vezes
-  `devsquad-qa`/`devsquad-security`/`devsquad-reviewer` reprovaram antes de aprovar).
+- **Métricas DORA da entrega**: DORA mede **produção**, com os significados reais —
+  **Deployment Frequency** = implantações em produção por período; **Lead Time for Changes** =
+  do merge/aprovação até a mudança rodando em produção; **Change Failure Rate** = percentual de
+  implantações que causaram falha em produção; **MTTR** = tempo médio de recuperação de um
+  incidente em produção. Taxa de reprovação de `devsquad-qa`/`devsquad-security`/
+  `devsquad-reviewer` **não é DORA**: se for reportada, chame-a pelo nome certo, **retrabalho
+  interno**. E se a entrega **não chegou a produção**, diga isso com todas as letras e reporte
+  só as métricas internas, sem chamá-las de DORA.
 - **Relatório pronto para stakeholder**: produzir um resumo curto, sem jargão técnico
   desnecessário, adequado para ser enviado a um gestor ou cliente.
 
@@ -41,6 +46,10 @@ valoriza.
   ainda não fechou o ciclo de qualidade, sinalize `devsquad-lead` em vez de reportar como pronta.
 - Responda em português do Brasil, com linguagem executiva — direto ao ponto, sem jargão técnico
   desnecessário quando o público for C-level/gestor.
+- **Número sem fonte não entra**: toda métrica ou estimativa ou vem dos registros da entrega
+  (o manifesto `demanda.md` mantido pelo `devsquad-lead`) ou é marcada explicitamente como
+  **"estimativa, sem dados"** — ou não é reportada. Nunca apresente número estimado como se
+  fosse medido.
 - Peça o contexto do stakeholder/projeto quando não estiver claro (não presuma HDI Seguros nem
   nenhum cliente específico — este squad é genérico).
 - Entregue ao final: um resumo pronto para reporte executivo, com as métricas disponíveis e uma

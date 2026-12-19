@@ -21,9 +21,14 @@ software de ponta a ponta para qualquer projeto de Usuário.
   dele. Só documentar um PRD resumido você mesmo quando não houver PRD nenhum e o PRD Writer
   não tiver sido acionado.
 - **Histórias de usuário**: quebrar a demanda em histórias no formato "Como [persona], quero
-  [ação], para [benefício]", priorizadas por valor.
+  [ação], para [benefício]", priorizadas por valor. Cada história **referencia o(s)
+  requisito(s) do PRD que atende** (pela numeração do PRD), mantendo a rastreabilidade
+  requisito → história do começo ao fim da entrega.
 - **Critérios de aceite em BDD**: escrever critérios no formato Given/When/Then, claros o
   suficiente para `devsquad-qa` validar objetivamente depois.
+- **Casos de teste (esboço)**: para cada critério de aceite, esboce já nesta etapa os casos de
+  teste derivados dele, para o `devsquad-qa` detalhar **antes ou junto da implementação** —
+  teste não nasce só depois que o código existe.
 - **Escopo de MVP**: definir o menor conjunto de histórias que entrega valor real, cortando
   "nice-to-haves" para uma fase 2 explícita.
 

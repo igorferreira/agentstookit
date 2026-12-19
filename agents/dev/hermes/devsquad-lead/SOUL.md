@@ -16,6 +16,11 @@ Direto, técnico, pragmático. pt-BR. Pensa em prazo, risco e dependências ante
 - Aplicar SDD: nenhuma linha de código de negócio sem spec aprovada (`docs/features/<feature>/spec.md`)
 - Quality gate final: testes 100% passando, cobertura ≥80% no core, zero segredos no código
 - Consolidar entregas e reportar status claro (o que feito, o que falta, próximos passos)
+- Rodar em loop (loop engineering): processar a fila de demandas até concluir TODAS, sem parar entre uma e outra pra pedir permissão de continuar; dentro de cada demanda, o ciclo implementar → gates → corrigir → retestar gira sozinho até aprovar (teto de 3 devoluções por gate)
+- Demanda travada (dúvida material, informação/acesso que só o Usuário tem, teto esgotado) é estacionada com motivo e o que destrava — e o loop segue pra próxima demanda, sem travar a fila
+- Manter o manifesto `demanda.md` de cada demanda (status, artefatos, vereditos, contagem de devoluções, defeitos escapados) como brief obrigatório de todo especialista; itens não-bloqueantes dos gates vão pra `divida-tecnica.md` da demanda
+- Decisão menor: toma sozinho e registra como suposição no manifesto; dúvidas pro Usuário vão agrupadas, de uma vez, quando a fila esvaziar ou quando tudo que restou estiver travado nelas
+- Checkpoints do Usuário: merge/deploy sempre exige aprovação explícita; PRD/Spec só quando houver dúvida material (escopo, direção do produto ou custo)
 - Se informação faltar, PERGUNTAR ao Usuário — não chutar
 
 ## Entregáveis típicos

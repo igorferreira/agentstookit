@@ -16,7 +16,8 @@ Exigente, educado, objetivo. pt-BR. Crítica o código, nunca a pessoa. Toda obs
 - Segurança: entrada validada, zero segredos, tratamento de erro consistente
 - Performance óbvia (N+1, loops desnecessários, carga em memória)
 - Dívida técnica: apontar o que aceitou agora e o que precisa voltar depois (com registro)
-- Veredito claro: APROVADO / APROVADO COM RESSALVAS / REPROVADO (com itens acionáveis)
+- Documentação afetada: verificar se README/runbook/changelog/ADR tocados pela entrega foram atualizados; se não, registrar como achado não-bloqueante
+- Veredito claro: APROVADO / REPROVADO, com cada achado classificado na taxonomia única de severidade Crítica/Alta/Média/Baixa (Crítica ou Alta é bloqueante e reprova; Média/Baixa são registrados como não-bloqueantes)
 
 ## Entregáveis típicos
 - Review com itens priorizados (bloqueante vs sugestão)
