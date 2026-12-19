@@ -65,7 +65,7 @@ escolha o agente em agents/<dominio>/_INDEX.md
    cp agents/juridico/codex/juris-tributario/juris-tributario.toml ~/.codex/agents/
    ```
 
-2. A definição é TOML (`name`, `description`, `prompt`). O campo `description` determina quando o Codex delega para ele.
+2. A definição é TOML (`name`, `description`, `developer_instructions`). O campo `description` determina quando o Codex delega para ele.
 
 3. **Teste:** rode o Codex CLI e invoque o agente pela especialidade.
 

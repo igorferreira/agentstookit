@@ -75,7 +75,8 @@ hermes -p finance-senior -z "Minhas saídas fixas mensais são X e a renda Y. Mo
 ```
 
 ```
-hermes -p financas-quitacao-dividas -z "Dívidas: [lista com valores, juros e vencimentos]. Ordene por custo efetivo (juros a.m.), calcule o impacto de pagar o mínimo em cada cenário e proponha uma sequência de quitação em 24 meses com valores mês a mês."
+# financas-quitacao-dividas não tem versão Hermes (só Claude e Codex) — invoque o agente nessas plataformas e cole o prompt:
+financas-quitacao-dividas: "Dívidas: [lista com valores, juros e vencimentos]. Ordene por custo efetivo (juros a.m.), calcule o impacto de pagar o mínimo em cada cenário e proponha uma sequência de quitação em 24 meses com valores mês a mês."
 ```
 
 ```
