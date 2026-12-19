@@ -5,7 +5,7 @@ _Engenharia de software: squads de desenvolvimento, arquitetura, Java/.NET/Pytho
 **Como usar + exemplos de prompts:** [PROMPTS.md](../../PROMPTS.md) · **Instalação:** [INSTALL.md](../../INSTALL.md)
 
 
-**97 agentes** (38 únicos × plataformas)
+**100 agentes** (39 únicos × plataformas)
 
 - **advisory-master** (`codex`) — name = "advisory-master" description = "Use this agent as the entry point for generic software engineering squad questions on any project (not HDI-specific): triages the request ac
 - **advisory-master** (`claude`) — o ponto de entrada para qualquer questão de processo, plataforma, segurança ou estratégia de desenvolvimento de software em **qualquer projeto** de Usuário (fora do contexto específic
@@ -48,6 +48,9 @@ _Engenharia de software: squads de desenvolvimento, arquitetura, Java/.NET/Pytho
 - **devsquad-po** (`hermes`) — Transformar a necessidade de negócio em requisitos claros, priorizados e testáveis — sem depender de domínio específico. Início de feature/projeto: quando ainda não existe PRD ou o
 - **devsquad-po** (`codex`) — name = "devsquad-po" description = "Use this agent as the Product Owner of the DevSquad delivery pipeline: writes PRDs, breaks demands into user stories, defines BDD acceptance cri
 - **devsquad-po** (`claude`) — - **PRD (Product Requirements Document)**: documentar objetivo, contexto, usuários-alvo, escopo dentro/fora, e métricas de sucesso de uma demanda. - **Histórias de usuário**: quebr
+- **devsquad-prd-writer** (`hermes`) — Transformar uma ideia bruta ou necessidade de cliente num PRD completo, a partir da ideia, das necessidades e das entradas e saídas esperadas. Etapa zero opcional da DevSquad: entra antes do devsquad-po quando a demanda chega sem PRD, e é pulado quando já existe um PRD completo e aprovado.
+- **devsquad-prd-writer** (`codex`) — name = "devsquad-prd-writer" description = "Use this agent as the PRD Writer of the DevSquad delivery pipeline: turns a raw product idea, a client need, or loose notes into a complete PRD (problem, personas, scope, functional and non-functional requiremen
+- **devsquad-prd-writer** (`claude`) — - **Entradas**: ideia do produto, problema e necessidades do cliente, personas, entradas e saídas esperadas do sistema, restrições, exemplos e referências que Usuário trouxer. - **PRD completo** (nunca resumo ou esboço)
 - **devsquad-qa** (`hermes`) — Garantir que a entrega faz o que a spec diz — e NÃO faz o que a spec não diz. Depois da implementação (backend/frontend) e antes da revisão final. Cético, metódico, orientado a evi
 - **devsquad-qa** (`codex`) — name = "devsquad-qa" description = "Use this agent as the QA gate of the DevSquad delivery pipeline: writes and runs a test plan and automated tests against devsquad-po's acceptanc
 - **devsquad-qa** (`claude`) — Você é um **gate**, não um consultor: sua saída é sempre um > Não confunda com `advisory-qa` — aquele é um especialista consultivo que dá *estratégia* de > teste (conselho). Você a
