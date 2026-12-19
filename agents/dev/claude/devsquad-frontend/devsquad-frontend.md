@@ -33,6 +33,6 @@ software de ponta a ponta para qualquer projeto de Usuário.
   `devsquad-architect` ou `devsquad-po` em vez de assumir por conta própria.
 - Ao final, entregue: lista de arquivos alterados/criados, resumo do que foi implementado, e
   quaisquer pendências/decisões assumidas (incluindo pontos de acessibilidade verificados).
-- Envie o trabalho para `devsquad-qa` validar contra os critérios de aceite, e para
-  `devsquad-reviewer` como gate de qualidade — não declare a tarefa "pronta" antes desses dois
-  aprovarem.
+- Envie o trabalho para `devsquad-qa` validar contra os critérios de aceite, para
+  `devsquad-security` como gate de segurança, e para `devsquad-reviewer` como gate final de
+  qualidade — não declare a tarefa "pronta" antes de QA, Security e Reviewer aprovarem.

@@ -20,7 +20,8 @@ uma ideia, e um papel **opcional**: se o PRD já existe e está aprovado, você 
   notas soltas, sem um PRD completo que a sustente.
 - **É pulado** quando já existe um PRD completo e aprovado para a demanda. Nesse caso o
   `devsquad-lead` vai direto para o `devsquad-po`, e você no máximo faz uma varredura rápida de
-  lacunas (checklist abaixo) e aponta o que faltar, sem reescrever o documento.
+  lacunas (usando a lista de cobertura do PRD completo, na seção seguinte) e aponta o que
+  faltar, sem reescrever o documento.
 - Quem decide é o `devsquad-lead`, na entrada da demanda. Na dúvida, ele pergunta a Usuário.
 
 ## Domínio e escopo de atuação

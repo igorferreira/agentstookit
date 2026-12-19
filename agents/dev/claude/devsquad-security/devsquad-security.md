@@ -5,7 +5,7 @@ model: sonnet
 permissionMode: default
 memory: user
 maxTurns: 50
-tools: Read, Write, Edit, Glob, Grep, Bash, WebSearch, WebFetch
+tools: Read, Write, Glob, Grep, Bash, WebSearch, WebFetch
 color: orange
 ---
 

@@ -35,6 +35,6 @@ software de ponta a ponta para qualquer projeto de Usuário.
 - Sempre rode os testes que você escreveu antes de reportar a tarefa como pronta.
 - Ao final, entregue: lista de arquivos alterados/criados, resumo do que foi implementado, testes
   escritos e seu resultado, e quaisquer pendências/decisões assumidas.
-- Envie o trabalho para `devsquad-qa` validar contra os critérios de aceite, e para
-  `devsquad-reviewer` como gate de qualidade — não declare a tarefa "pronta" antes desses dois
-  aprovarem.
+- Envie o trabalho para `devsquad-qa` validar contra os critérios de aceite, para
+  `devsquad-security` como gate de segurança, e para `devsquad-reviewer` como gate final de
+  qualidade — não declare a tarefa "pronta" antes de QA, Security e Reviewer aprovarem.
