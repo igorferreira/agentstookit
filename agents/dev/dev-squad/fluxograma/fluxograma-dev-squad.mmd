@@ -1,0 +1,28 @@
+%% Dev Squad — fluxograma (11 agentes devsquad-*)
+flowchart TD
+    A["1. LEAD — ORQUESTRADOR<br/>Recebe a demanda, quebra em tarefas e coordena o loop"] --> B
+    B["2. PRD WRITER — etapa zero OPCIONAL<br/>Escreve o PRD se a demanda chega como ideia bruta"]
+    B -- "PRD completo e aprovado (ex.: vindo da Product Squad)" --> C
+    B --> C
+    C["3. PO — PRODUCT OWNER<br/>Histórias, critérios de aceite em BDD e escopo MVP"] --> D
+    D["4. ARCHITECT<br/>Spec técnica, contratos OpenAPI, ADRs e stack justificada"] --> E
+    D --> F
+    E["5. BACKEND<br/>Código servidor, dados, migrations e testes"] --> G
+    F["5. FRONTEND<br/>Interface, experiência e testes"] --> G
+    G{"6. GATES EM PARALELO<br/>QA: testes, cobertura, WCAG 2.2 AA<br/>Security: STRIDE e achados por severidade<br/>DevSecOps: pipeline, containers, scanning"}
+    G -- "REPROVADO / BLOQUEADO<br/>severidade crítica/alta não avança<br/>volta p/ correção (máx. 3 devoluções por gate)" --> E
+    G -- "REPROVADO / BLOQUEADO" --> F
+    G -- "3ª reprovação no mesmo gate" --> G1["ESCALA PARA IGOR<br/>com o histórico do gate"]
+    G -- "APROVADO nos 3 gates" --> H
+    H{"7. REVIEWER — gate final de código<br/>Itens bloqueantes com arquivo e motivo"}
+    H -- "REPROVADO" --> E
+    H -- "APROVADO" --> I
+    I{"8. CHECKPOINT HUMANO<br/>Igor aprova merge e deploy?"}
+    I -- "NÃO" --> I1["AGUARDA APROVAÇÃO<br/>Nada vai para produção"]
+    I -- "SIM" --> J
+    J["9. PRODUÇÃO — DEVSECOPS FECHA<br/>PR / merge, deploy (feature flag se houver risco)<br/>e smoke test pós-deploy"] --> K
+    K["10. STRATEGY<br/>Resumo executivo e métricas p/ stakeholders"]
+
+    LOOP["TRANSVERSAL — MODO LOOP (Lead):<br/>fila de demandas até concluir todas;<br/>demanda travada é estacionada sem travar a fila;<br/>dúvidas materiais agrupadas para Igor;<br/>manifesto demanda.md registra status, artefatos e vereditos"]
+    LOOP -.-> A
+    LOOP -.-> G

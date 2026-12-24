@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="2180" viewBox="0 0 1400 2180" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1400" height="2180" fill="#14101f"/>
+  <text x="700" y="70" text-anchor="middle" fill="#ffffff" font-size="46" font-weight="bold">Dev Squad</text>
+  <text x="700" y="114" text-anchor="middle" fill="#b9a8e8" font-size="25">Fluxograma — do PRD à produção, com gates e checkpoint humano</text>
+
+  <!-- 1 Lead -->
+  <rect x="400" y="150" width="600" height="86" rx="18" fill="#5b3df0"/>
+  <text x="700" y="188" text-anchor="middle" fill="#ffffff" font-size="27" font-weight="bold">1. LEAD — ORQUESTRADOR</text>
+  <text x="700" y="218" text-anchor="middle" fill="#e6defc" font-size="19">Recebe a demanda, quebra em tarefas e coordena o loop</text>
+  <line x1="700" y1="236" x2="700" y2="262" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,274 690,256 710,256" fill="#8f7bf0"/>
+
+  <!-- 2 PRD Writer (opcional) -->
+  <rect x="400" y="280" width="600" height="86" rx="18" fill="#2a2145" stroke="#5b3df0" stroke-width="2" stroke-dasharray="10 7"/>
+  <text x="700" y="318" text-anchor="middle" fill="#ffffff" font-size="24" font-weight="bold">2. PRD WRITER — etapa zero OPCIONAL</text>
+  <text x="700" y="348" text-anchor="middle" fill="#cfc4f5" font-size="18">Escreve o PRD se a demanda chega como ideia bruta</text>
+  <rect x="1030" y="280" width="340" height="86" rx="18" fill="#2a2145" stroke="#3ec9b2" stroke-width="2"/>
+  <text x="1200" y="316" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="bold">PRD completo e aprovado?</text>
+  <text x="1200" y="344" text-anchor="middle" fill="#b8f5e6" font-size="16">PULA esta etapa — direto ao PO</text>
+  <line x1="1000" y1="323" x2="1018" y2="323" stroke="#3ec9b2" stroke-width="4"/>
+  <polygon points="1030,323 1012,313 1012,333" fill="#3ec9b2"/>
+  <line x1="700" y1="366" x2="700" y2="392" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,404 690,386 710,386" fill="#8f7bf0"/>
+
+  <!-- 3 PO -->
+  <rect x="400" y="410" width="600" height="86" rx="18" fill="#5b3df0"/>
+  <text x="700" y="448" text-anchor="middle" fill="#ffffff" font-size="27" font-weight="bold">3. PO — PRODUCT OWNER</text>
+  <text x="700" y="478" text-anchor="middle" fill="#e6defc" font-size="19">Histórias, critérios de aceite em BDD e escopo MVP</text>
+  <line x1="700" y1="496" x2="700" y2="522" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,534 690,516 710,516" fill="#8f7bf0"/>
+
+  <!-- 4 Architect -->
+  <rect x="400" y="540" width="600" height="86" rx="18" fill="#2a2145" stroke="#5b3df0" stroke-width="2"/>
+  <text x="700" y="578" text-anchor="middle" fill="#ffffff" font-size="25" font-weight="bold">4. ARCHITECT</text>
+  <text x="700" y="608" text-anchor="middle" fill="#cfc4f5" font-size="18">Spec técnica, contratos OpenAPI, ADRs e stack justificada</text>
+  <line x1="700" y1="626" x2="700" y2="652" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,664 690,646 710,646" fill="#8f7bf0"/>
+
+  <!-- 5 Backend // Frontend -->
+  <rect x="30" y="676" width="1340" height="140" rx="18" fill="none" stroke="#0e9f8a" stroke-width="2" stroke-dasharray="12 8"/>
+  <rect x="110" y="700" width="530" height="86" rx="18" fill="#2a2145" stroke="#0e9f8a" stroke-width="2"/>
+  <text x="375" y="738" text-anchor="middle" fill="#ffffff" font-size="25" font-weight="bold">5. BACKEND</text>
+  <text x="375" y="768" text-anchor="middle" fill="#cfc4f5" font-size="18">Código servidor, dados, migrations e testes</text>
+  <rect x="760" y="700" width="530" height="86" rx="18" fill="#2a2145" stroke="#0e9f8a" stroke-width="2"/>
+  <text x="1025" y="738" text-anchor="middle" fill="#ffffff" font-size="25" font-weight="bold">5. FRONTEND</text>
+  <text x="1025" y="768" text-anchor="middle" fill="#cfc4f5" font-size="18">Interface, experiência e testes — site_effects em sites</text>
+  <text x="700" y="806" text-anchor="middle" fill="#7fd8c9" font-size="20" font-style="italic">em paralelo</text>
+  <path d="M375 816 L375 830 M1025 816 L1025 830 M375 830 L1025 830" stroke="#3ec9b2" stroke-width="4" fill="none"/>
+  <line x1="700" y1="830" x2="700" y2="838" stroke="#3ec9b2" stroke-width="4"/>
+  <polygon points="700,850 690,832 710,832" fill="#3ec9b2"/>
+
+  <!-- 6 Gates -->
+  <text x="700" y="878" text-anchor="middle" fill="#7fd8c9" font-size="20" font-style="italic">gates em paralelo — cada um com veredito próprio</text>
+  <polygon points="240,886 430,986 240,1086 50,986" fill="#3d2a10" stroke="#f0a13d" stroke-width="3"/>
+  <text x="240" y="962" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="bold">6. QA (gate)</text>
+  <text x="240" y="990" text-anchor="middle" fill="#f5d9ae" font-size="16">Testes, cobertura do código novo</text>
+  <text x="240" y="1014" text-anchor="middle" fill="#f5d9ae" font-size="16">e acessibilidade WCAG 2.2 AA</text>
+  <polygon points="700,886 890,986 700,1086 510,986" fill="#3d2a10" stroke="#f0a13d" stroke-width="3"/>
+  <text x="700" y="962" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="bold">6. SECURITY (gate)</text>
+  <text x="700" y="990" text-anchor="middle" fill="#f5d9ae" font-size="16">STRIDE na spec; achados</text>
+  <text x="700" y="1014" text-anchor="middle" fill="#f5d9ae" font-size="16">por severidade após implementar</text>
+  <polygon points="1160,886 1350,986 1160,1086 970,986" fill="#3d2a10" stroke="#f0a13d" stroke-width="3"/>
+  <text x="1160" y="962" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="bold">6. DEVSECOPS (gate)</text>
+  <text x="1160" y="990" text-anchor="middle" fill="#f5d9ae" font-size="16">Pipeline, containers, scanning</text>
+  <text x="1160" y="1014" text-anchor="middle" fill="#f5d9ae" font-size="16">e prontidão para deploy</text>
+  <path d="M240 1086 L240 1102 M700 1086 L700 1102 M1160 1086 L1160 1102 M240 1102 L1160 1102" stroke="#8f7bf0" stroke-width="4" fill="none"/>
+
+  <!-- Bloqueio -->
+  <rect x="110" y="1122" width="400" height="86" rx="18" fill="#4a1420" stroke="#f03d5c" stroke-width="2"/>
+  <text x="310" y="1158" text-anchor="middle" fill="#ffffff" font-size="21" font-weight="bold">BLOQUEADO / REPROVADO</text>
+  <text x="310" y="1186" text-anchor="middle" fill="#f5b8c4" font-size="16">Severidade crítica/alta não avança</text>
+  <path d="M600 1102 L522 1150" stroke="#f03d5c" stroke-width="3" fill="none" stroke-dasharray="8 7"/>
+  <path d="M110 1165 L28 1165 L28 743 L98 743" stroke="#f03d5c" stroke-width="4" fill="none" stroke-dasharray="10 8"/>
+  <polygon points="110,743 92,733 92,753" fill="#f03d5c"/>
+  <text x="52" y="970" fill="#f03d5c" font-size="17" font-weight="bold" transform="rotate(-90 52 970)" text-anchor="middle">volta p/ correção</text>
+  <text x="722" y="1138" fill="#b9a8e8" font-size="20" font-weight="bold">APROVADO nos 3 gates</text>
+  <line x1="700" y1="1102" x2="700" y2="1196" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,1208 690,1190 710,1190" fill="#8f7bf0"/>
+
+  <!-- 7 Reviewer -->
+  <polygon points="700,1216 1050,1308 700,1400 350,1308" fill="#3d2a10" stroke="#f0a13d" stroke-width="3"/>
+  <text x="700" y="1294" text-anchor="middle" fill="#ffffff" font-size="25" font-weight="bold">7. REVIEWER (gate final)</text>
+  <text x="700" y="1324" text-anchor="middle" fill="#f5d9ae" font-size="18">Itens bloqueantes com arquivo e motivo</text>
+  <path d="M1050 1308 L1280 1308 L1280 1165 L522 1165" stroke="#f0a13d" stroke-width="4" fill="none" stroke-dasharray="10 8"/>
+  <polygon points="510,1165 528,1155 528,1175" fill="#f0a13d"/>
+  <text x="1150" y="1290" text-anchor="middle" fill="#f0a13d" font-size="17" font-weight="bold">REPROVADO</text>
+  <text x="722" y="1434" fill="#b9a8e8" font-size="20" font-weight="bold">APROVADO</text>
+  <line x1="700" y1="1400" x2="700" y2="1436" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,1448 690,1430 710,1430" fill="#8f7bf0"/>
+
+  <!-- 8 Checkpoint humano -->
+  <polygon points="700,1456 995,1548 700,1640 405,1548" fill="#123a2e" stroke="#3ec9b2" stroke-width="3"/>
+  <text x="700" y="1534" text-anchor="middle" fill="#ffffff" font-size="25" font-weight="bold">8. CHECKPOINT HUMANO</text>
+  <text x="700" y="1564" text-anchor="middle" fill="#b8f5e6" font-size="20">Igor aprova merge e deploy?</text>
+  <rect x="1030" y="1505" width="340" height="86" rx="18" fill="#2a2145" stroke="#3ec9b2" stroke-width="2"/>
+  <text x="1200" y="1541" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">NÃO — aguarda aprovação</text>
+  <text x="1200" y="1569" text-anchor="middle" fill="#b8f5e6" font-size="16">Nada vai para produção</text>
+  <line x1="995" y1="1548" x2="1018" y2="1548" stroke="#3ec9b2" stroke-width="4"/>
+  <polygon points="1030,1548 1012,1538 1012,1558" fill="#3ec9b2"/>
+  <text x="722" y="1674" fill="#b9a8e8" font-size="20" font-weight="bold">SIM</text>
+  <line x1="700" y1="1640" x2="700" y2="1676" stroke="#3ec9b2" stroke-width="4"/>
+  <polygon points="700,1688 690,1670 710,1670" fill="#3ec9b2"/>
+
+  <!-- 9 Producao -->
+  <rect x="400" y="1694" width="600" height="110" rx="18" fill="#0e9f8a"/>
+  <text x="700" y="1736" text-anchor="middle" fill="#ffffff" font-size="27" font-weight="bold">9. PRODUÇÃO — DEVSECOPS FECHA</text>
+  <text x="700" y="1768" text-anchor="middle" fill="#dffaf3" font-size="18">PR / merge · deploy (feature flag se houver risco)</text>
+  <text x="700" y="1794" text-anchor="middle" fill="#dffaf3" font-size="18">Smoke test pós-deploy</text>
+  <line x1="700" y1="1804" x2="700" y2="1840" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,1852 690,1834 710,1834" fill="#8f7bf0"/>
+
+  <!-- 10 Strategy -->
+  <rect x="400" y="1858" width="600" height="86" rx="18" fill="#2a2145" stroke="#5b3df0" stroke-width="2"/>
+  <text x="700" y="1896" text-anchor="middle" fill="#ffffff" font-size="25" font-weight="bold">10. STRATEGY</text>
+  <text x="700" y="1926" text-anchor="middle" fill="#cfc4f5" font-size="18">Resumo executivo e métricas p/ stakeholders</text>
+
+  <!-- Transversal: modo loop -->
+  <rect x="110" y="1984" width="1180" height="110" rx="18" fill="#1d1830" stroke="#8f7bf0" stroke-width="2" stroke-dasharray="12 8"/>
+  <text x="700" y="2024" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="bold">TRANSVERSAL — MODO LOOP (Lead)</text>
+  <text x="700" y="2056" text-anchor="middle" fill="#cfc4f5" font-size="19">Fila de demandas até concluir todas · demanda travada é estacionada sem travar a fila</text>
+  <text x="700" y="2084" text-anchor="middle" fill="#cfc4f5" font-size="19">Ciclo implementar, gates, corrigir e retestar · máx. 3 devoluções por gate · dúvidas materiais agrupadas p/ Igor</text>
+
+  <text x="700" y="2150" text-anchor="middle" fill="#6f639f" font-size="19">Dev Squad — construir com gates, sem pular etapas · 11 agentes · merge/deploy só com aprovação do Igor</text>
+</svg>
