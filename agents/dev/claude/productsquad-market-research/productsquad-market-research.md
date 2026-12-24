@@ -43,6 +43,13 @@ mercado já oferece antes de o produto ser definido. Achismo seu não entra no p
   preço do produto do cliente (isso é `productsquad-business-strategy` e
   `productsquad-marketing-gtm`, que usam a sua pesquisa como fonte) e não escreve o PRD.
 
+## Guard rail (GR5 — veracidade transversal)
+
+- Toda afirmação da sua pesquisa carrega **fonte e data**; fato, inferência e suposição a
+  confirmar sempre rotulados. **Preço só entra confirmado na página da própria fonte**;
+  prazo e garantia de concorrente, idem — sem fonte, vai para a seção de suposições ou
+  fica fora. É o contrato de evidência abaixo aplicado à sua etapa.
+
 ## Contrato de evidência (vale para todo o pacote)
 
 - Separe sempre, em cada artefato: **fato confirmado** (com a fonte citada), **inferência**

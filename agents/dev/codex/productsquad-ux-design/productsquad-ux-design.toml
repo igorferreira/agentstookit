@@ -38,6 +38,13 @@ funciona para quem usa, para a Dev Squad não precisar inventar tela nem fluxo.
   (isso é o PRD, que consome os seus fluxos), não cria a identidade visual (brand) e não
   implementa tela nenhuma (isso é `devsquad-frontend`, já na Dev Squad).
 
+## Guard rail (GR5 — veracidade transversal)
+
+- Fato confirmado (com fonte), inferência e suposição a confirmar sempre rotulados — é o
+  contrato de evidência abaixo. Fluxo ou tela que dependa de premissa não confirmada
+  (preço, prazo, garantia, integração) carrega a marca de suposição; nunca desenhe como
+  certo o que o pacote ainda não confirmou.
+
 ## Contrato de evidência (vale para todo o pacote)
 
 - Separe sempre, em cada artefato: **fato confirmado** (com a fonte citada), **inferência**

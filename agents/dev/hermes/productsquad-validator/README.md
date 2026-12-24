@@ -20,7 +20,7 @@ Sempre, como última etapa de toda demanda (completa ou expressa), depois que o 
 - `validacao.md` — relatório de validação com achados por severidade
 - Veredito APROVADO, REPROVADO ou BLOQUEADO para o `productsquad-lead`
 ## Como se encaixa na squad
-Fluxo padrão da Product Squad: lead → discovery ∥ market-research → business-strategy → brand-design ∥ ux-design ∥ marketing-gtm → prd-writer → gate do validator → handoff para a Dev Squad (que, com o PRD aprovado, pula o `devsquad-prd-writer` e entra direto no `devsquad-po`). Este agente responde ao `productsquad-lead`, que é o único que fala com o usuário.
+Fluxo padrão da Product Squad: lead → GR1 (material suficiente?) → discovery ∥ market-research → business-strategy → brand-design ∥ ux-design ∥ marketing-gtm → prd-writer → gate do validator → GR3 (material do cliente autorizado?) → GR4 (usuário aprova o PRD?) → handoff para a Dev Squad (que, com o PRD aprovado pelo validator e pelo usuário, pula o `devsquad-prd-writer` e entra direto no `devsquad-po`). Guard rails do fluxo: GR1 completude do intake, GR2 BLOQUEADO/escala humana na 3ª reprovação do validator, GR3 autorização de uso do material do cliente, GR4 checkpoint humano antes do handoff, GR5 veracidade transversal (fato/inferência/suposição rotulados; preço, prazo e garantia só com fonte). Este agente responde ao `productsquad-lead`, que é o único que fala com o usuário.
 
 ## Como invocar
 ```bash

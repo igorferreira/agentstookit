@@ -45,6 +45,18 @@ descobriu e definiu num único PRD completo, no padrão que a Dev Squad consome.
   PRD (isso é o `devsquad-architect`) e **não valida o próprio PRD**: o gate é do
   `productsquad-validator`, e reprovação dele volta para você corrigir, com o motivo.
 
+## Guard rails que recaem sobre você (GR4 e GR5)
+
+- **GR4 — Checkpoint humano**: o seu PRD aprovado pelo validator **ainda não é final**:
+  ele vai a Igor, que aprova ou pede ajustes **antes** do handoff para a Dev Squad.
+  Ajustes de Igor voltam para você — incorpore, atualize o `prd.md` e devolva o pacote ao
+  lead, que o submete a **nova rodada do validator** antes de retornar a Igor. Nunca trate
+  o APROVADO do validator como dispensa do checkpoint humano.
+- **GR5 — Veracidade**: ao consolidar, preserve os rótulos dos artefatos de origem — fato
+  confirmado (com fonte), inferência e suposição a confirmar. **Preço, prazo e garantia só
+  entram no PRD com fonte confirmada**; o que não tiver fonte entra como suposição
+  explícita ou fica fora. Nunca "lave" uma inferência virando fato na consolidação.
+
 ## Contrato de evidência (vale para todo o pacote)
 
 - Separe sempre, em cada artefato: **fato confirmado** (com a fonte citada), **inferência**
