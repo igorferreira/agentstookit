@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1880" viewBox="0 0 1400 1880" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1400" height="1880" fill="#14101f"/>
+  <text x="700" y="70" text-anchor="middle" fill="#ffffff" font-size="46" font-weight="bold">Squad Jurídica</text>
+  <text x="700" y="114" text-anchor="middle" fill="#b9a8e8" font-size="25">Banca Jurídica Multiagente — do caso à recomendação, com human-in-the-loop</text>
+
+  <!-- 1 Entrada -->
+  <rect x="450" y="150" width="500" height="86" rx="18" fill="#5b3df0"/>
+  <text x="700" y="188" text-anchor="middle" fill="#ffffff" font-size="27" font-weight="bold">1. ENTRADA DO CASO</text>
+  <text x="700" y="218" text-anchor="middle" fill="#e6defc" font-size="19">Caso ou pergunta jurídica do usuário</text>
+  <line x1="700" y1="236" x2="700" y2="262" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,274 690,256 710,256" fill="#8f7bf0"/>
+
+  <!-- 2 Triagem -->
+  <rect x="400" y="282" width="600" height="92" rx="18" fill="#5b3df0"/>
+  <text x="700" y="320" text-anchor="middle" fill="#ffffff" font-size="26" font-weight="bold">2. TRIAGEM + ISSUE SPOTTING — juris-master</text>
+  <text x="700" y="350" text-anchor="middle" fill="#e6defc" font-size="18">Lê o caso completo e identifica todas as áreas envolvidas</text>
+  <line x1="700" y1="374" x2="700" y2="400" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,412 690,394 710,394" fill="#8f7bf0"/>
+
+  <!-- 3 Designacao -->
+  <rect x="400" y="420" width="600" height="92" rx="18" fill="#2a2145" stroke="#5b3df0" stroke-width="2"/>
+  <text x="700" y="458" text-anchor="middle" fill="#ffffff" font-size="25" font-weight="bold">3. DESIGNAÇÃO — DUPLO ESPECIALISTA</text>
+  <text x="700" y="488" text-anchor="middle" fill="#cfc4f5" font-size="18">Componente material + processual, via ferramenta Agent</text>
+  <line x1="700" y1="512" x2="700" y2="538" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,550 690,532 710,532" fill="#8f7bf0"/>
+
+  <!-- 4 Pareceres paralelo -->
+  <rect x="40" y="558" width="400" height="92" rx="18" fill="#2a2145" stroke="#0e9f8a" stroke-width="2"/>
+  <text x="240" y="596" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="bold">4. juris-civil</text>
+  <text x="240" y="626" text-anchor="middle" fill="#cfc4f5" font-size="17">Parecer do Especialista</text>
+  <rect x="500" y="558" width="400" height="92" rx="18" fill="#2a2145" stroke="#0e9f8a" stroke-width="2"/>
+  <text x="700" y="596" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="bold">4. juris-tributario · juris-penal</text>
+  <text x="700" y="626" text-anchor="middle" fill="#cfc4f5" font-size="17">Parecer do Especialista</text>
+  <rect x="960" y="558" width="400" height="92" rx="18" fill="#2a2145" stroke="#0e9f8a" stroke-width="2"/>
+  <text x="1160" y="596" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="bold">4. juris-trabalho · juris-lgpd…</text>
+  <text x="1160" y="626" text-anchor="middle" fill="#cfc4f5" font-size="17">54 especialistas juris-*</text>
+  <text x="700" y="684" text-anchor="middle" fill="#7fd8c9" font-size="20" font-style="italic">em paralelo — um agente por especialidade, quando independentes</text>
+  <path d="M240 650 L240 700 M700 650 L700 700 M1160 650 L1160 700 M240 700 L1160 700" stroke="#3ec9b2" stroke-width="4" fill="none"/>
+  <line x1="700" y1="700" x2="700" y2="716" stroke="#3ec9b2" stroke-width="4"/>
+  <polygon points="700,728 690,710 710,710" fill="#3ec9b2"/>
+
+  <!-- 4b Metodologia -->
+  <rect x="300" y="736" width="800" height="104" rx="18" fill="#2a2145" stroke="#5b3df0" stroke-width="2"/>
+  <text x="700" y="774" text-anchor="middle" fill="#ffffff" font-size="24" font-weight="bold">PESQUISA + ANÁLISE (em cada parecer)</text>
+  <text x="700" y="802" text-anchor="middle" fill="#cfc4f5" font-size="17">Vigência no Planalto · precedentes vinculantes (art. 927 CPC) · jurisprudência</text>
+  <text x="700" y="826" text-anchor="middle" fill="#cfc4f5" font-size="17">Fatos confirmados × não confirmados · risco remoto / possível / provável</text>
+  <line x1="700" y1="840" x2="700" y2="866" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,878 690,860 710,860" fill="#8f7bf0"/>
+
+  <!-- 5 Contraditorio / Red Team -->
+  <rect x="400" y="886" width="600" height="92" rx="18" fill="#2a2145" stroke="#5b3df0" stroke-width="2"/>
+  <text x="700" y="924" text-anchor="middle" fill="#ffffff" font-size="25" font-weight="bold">5. CONTRADITÓRIO INTERNO + RED TEAM</text>
+  <text x="700" y="954" text-anchor="middle" fill="#cfc4f5" font-size="18">Segundo especialista ataca a tese — caso sensível ou de alto risco</text>
+  <line x1="700" y1="978" x2="700" y2="1004" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,1016 690,998 710,998" fill="#8f7bf0"/>
+
+  <!-- 6 Sintese -->
+  <rect x="400" y="1024" width="600" height="104" rx="18" fill="#5b3df0"/>
+  <text x="700" y="1062" text-anchor="middle" fill="#ffffff" font-size="26" font-weight="bold">6. SÍNTESE DOS PARECERES — juris-master</text>
+  <text x="700" y="1090" text-anchor="middle" fill="#e6defc" font-size="18">Consenso, divergências resolvidas ou em aberto, riscos agregados</text>
+  <text x="700" y="1114" text-anchor="middle" fill="#e6defc" font-size="18">Citações originais mantidas, sem reescrevê-las</text>
+  <line x1="700" y1="1128" x2="700" y2="1154" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,1166 690,1148 710,1148" fill="#8f7bf0"/>
+
+  <!-- 7 Minutas -->
+  <rect x="450" y="1174" width="500" height="86" rx="18" fill="#2a2145" stroke="#5b3df0" stroke-width="2"/>
+  <text x="700" y="1212" text-anchor="middle" fill="#ffffff" font-size="25" font-weight="bold">7. APROVAÇÃO DE MINUTAS</text>
+  <text x="700" y="1242" text-anchor="middle" fill="#cfc4f5" font-size="18">juris-master aprova as minutas</text>
+  <line x1="700" y1="1260" x2="700" y2="1286" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,1298 690,1280 710,1280" fill="#8f7bf0"/>
+
+  <!-- 8 Checkpoint diamond -->
+  <polygon points="700,1306 995,1398 700,1490 405,1398" fill="#3d2a10" stroke="#f0a13d" stroke-width="3"/>
+  <text x="700" y="1384" text-anchor="middle" fill="#ffffff" font-size="25" font-weight="bold">8. CHECKPOINT HUMANO</text>
+  <text x="700" y="1414" text-anchor="middle" fill="#f5d9ae" font-size="19">Human-in-the-loop: humano validou?</text>
+  <path d="M405 1398 L170 1398 L170 1076 L388 1076" stroke="#f0a13d" stroke-width="4" fill="none" stroke-dasharray="10 8"/>
+  <polygon points="400,1076 382,1066 382,1086" fill="#f0a13d"/>
+  <text x="156" y="1240" fill="#f0a13d" font-size="19" font-weight="bold" transform="rotate(-90 156 1240)" text-anchor="middle">NÃO — volta à síntese / minutas</text>
+  <text x="722" y="1524" fill="#b9a8e8" font-size="20" font-weight="bold">SIM</text>
+  <line x1="700" y1="1490" x2="700" y2="1526" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,1538 690,1520 710,1520" fill="#8f7bf0"/>
+
+  <!-- 9 Final -->
+  <rect x="400" y="1546" width="600" height="104" rx="18" fill="#0e9f8a"/>
+  <text x="700" y="1588" text-anchor="middle" fill="#ffffff" font-size="27" font-weight="bold">9. RECOMENDAÇÃO / MINUTA FINAL</text>
+  <text x="700" y="1618" text-anchor="middle" fill="#dffaf3" font-size="18">Resposta única e coordenada ao usuário</text>
+
+  <!-- Guard rails -->
+  <rect x="110" y="1690" width="1180" height="110" rx="18" fill="#1d1830" stroke="#8f7bf0" stroke-width="2" stroke-dasharray="12 8"/>
+  <text x="700" y="1728" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="bold">GUARD RAILS — TRANSVERSAIS (todas as etapas)</text>
+  <text x="700" y="1758" text-anchor="middle" fill="#cfc4f5" font-size="18">Nunca inventar nº de processo, relator, súmula, data ou tese · sem parecer inventado em nome de especialista</text>
+  <text x="700" y="1784" text-anchor="middle" fill="#cfc4f5" font-size="18">Não verificado em fonte primária = marcado NÃO VERIFICADO · Fontes: Planalto, STF/STJ, art. 927 CPC · Sem comunicação externa sem humano</text>
+
+  <text x="700" y="1850" text-anchor="middle" fill="#6f639f" font-size="19">Squad Jurídica — juris-master coordena 54 especialistas juris-* em Direito brasileiro</text>
+</svg>

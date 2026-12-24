@@ -1,0 +1,20 @@
+flowchart TD
+    A["1. ENTRADA DO CASO<br/>Caso ou pergunta jurídica do usuário"] --> B["2. TRIAGEM + ISSUE SPOTTING — juris-master<br/>Lê o caso completo e identifica todas as áreas envolvidas"]
+    B --> C["3. DESIGNAÇÃO — DUPLO ESPECIALISTA<br/>Componente material + processual, via ferramenta Agent"]
+    C --> D1["4. juris-civil<br/>Parecer do Especialista"]
+    C --> D2["4. juris-tributario · juris-penal<br/>Parecer do Especialista"]
+    C --> D3["4. juris-trabalho · juris-lgpd…<br/>54 especialistas juris-*"]
+    D1 --> E["PESQUISA + ANÁLISE — em cada parecer<br/>Vigência no Planalto · precedentes vinculantes, art. 927 CPC · jurisprudência<br/>Fatos confirmados × não confirmados · risco remoto / possível / provável"]
+    D2 --> E
+    D3 --> E
+    E --> F["5. CONTRADITÓRIO INTERNO + RED TEAM<br/>Segundo especialista ataca a tese — caso sensível ou de alto risco"]
+    F --> G["6. SÍNTESE DOS PARECERES — juris-master<br/>Consenso, divergências, riscos agregados · citações sem reescrever"]
+    G --> H["7. APROVAÇÃO DE MINUTAS<br/>juris-master aprova as minutas"]
+    H --> I{"8. CHECKPOINT HUMANO<br/>Human-in-the-loop: humano validou?"}
+    I -->|"NÃO"| G
+    I -->|"SIM"| J["9. RECOMENDAÇÃO / MINUTA FINAL<br/>Resposta única e coordenada ao usuário"]
+
+    GR["GUARD RAILS — TRANSVERSAIS<br/>Nunca inventar nº de processo, relator, súmula, data ou tese<br/>Não verificado em fonte primária = ⚠️ INFORMAÇÃO NÃO VERIFICADA<br/>Fontes: Planalto, STF/STJ, art. 927 CPC<br/>Sem comunicação externa nem decisão irreversível sem humano"]
+    GR -.-> A
+    GR -.-> E
+    GR -.-> J
