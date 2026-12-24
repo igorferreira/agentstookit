@@ -1,0 +1,31 @@
+%% Banca Advisory — Banca Multidisciplinar de Engenharia de Software (genérica, qualquer projeto)
+%% Fonte: agents/dev/claude/advisory-master/advisory-master.md e agents/dev/_INDEX.md
+flowchart TD
+    A["1. PERGUNTA DE ENGENHARIA / PROCESSO<br/>Processo, plataforma, segurança ou estratégia<br/>de desenvolvimento de software — qualquer projeto"] --> B
+    B["2. TRIAGEM — ADVISORY-MASTER<br/>Chefe de Engenharia (Head of Engineering virtual) da banca:<br/>identifica o(s) especialista(s) relevante(s)"] --> C
+    C{"QUAL O CAMINHO?<br/>domínio único · vários domínios · stack profunda"}
+    C -- "Domínio único" --> D["RESPOSTA DIRETA DO MASTER<br/>Responde sem delegar, mantendo o mesmo<br/>padrão de qualidade dos especialistas"]
+    C -- "Vários domínios (em paralelo)" --> E
+    C -- "Vários domínios (em paralelo)" --> F
+    C -- "Vários domínios (em paralelo)" --> G
+    C -- "Vários domínios (em paralelo)" --> H
+    C -- "Implementação profunda numa stack" --> I["ARQUITETOS DE STACK (saída lateral)<br/>java-architect (Java/Spring) · dotnet-architect (.NET/C#)<br/>ai-solution-architect (LLM/RAG/agentes) · solution-architect (arquitetura corporativa multi-stack)"]
+    E["ADVISORY-PLATFORM<br/>DevEx, plataforma interna de desenvolvedores,<br/>ferramental de IA para devs, scaffolding, métricas SPACE"]
+    F["ADVISORY-SECURITY<br/>DevSecOps, segurança de pipeline, LGPD/GDPR,<br/>governança de IA, ISO 27001, NIST, SOC 2"]
+    G["ADVISORY-QA<br/>Estratégia e automação de testes (unitário/integração/E2E),<br/>quality gates em CI/CD, performance/carga, testes flaky"]
+    H["ADVISORY-STRATEGY<br/>Comunicação executiva, ROI, métricas DORA,<br/>estratégia de adoção de IA por ondas"]
+    E --> J
+    F --> J
+    G --> J
+    H --> J
+    D --> J
+    J["3. SÍNTESE — ADVISORY-MASTER<br/>Sintetiza as respostas numa recomendação<br/>única e coerente, prática e orientada a decisão"] --> K
+    K["RECOMENDAÇÃO FINAL<br/>Relatório do que foi realizado: artefatos produzidos,<br/>hipóteses assumidas, pendências e próximos passos"]
+
+    CTX["CONTEXTO (transversal): contexto do projeto/cliente não está claro?<br/>O master pergunta ou assume explicitamente — a banca é genérica<br/>e não presume nada específico de nenhum cliente"]
+    CTX -.-> B
+
+    %% Nota: banca GENÉRICA, para qualquer projeto. Questões de HDI Seguros/InsureMO
+    %% vão para a banca dedicada da HDI (devex-platform-senior,
+    %% devsecops-governance-senior, digital-transformation-exec,
+    %% insurance-domain-senior) — não é esta banca.

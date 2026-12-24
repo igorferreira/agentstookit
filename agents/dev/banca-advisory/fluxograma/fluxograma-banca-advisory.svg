@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1480" viewBox="0 0 1400 1480" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1400" height="1480" fill="#14101f"/>
+  <text x="700" y="70" text-anchor="middle" fill="#ffffff" font-size="46" font-weight="bold">Banca Advisory</text>
+  <text x="700" y="114" text-anchor="middle" fill="#b9a8e8" font-size="25">Banca Multidisciplinar de Engenharia de Software — genérica, para qualquer projeto</text>
+
+  <!-- 1 Pergunta -->
+  <rect x="400" y="150" width="600" height="86" rx="18" fill="#5b3df0"/>
+  <text x="700" y="188" text-anchor="middle" fill="#ffffff" font-size="27" font-weight="bold">1. PERGUNTA DE ENGENHARIA</text>
+  <text x="700" y="218" text-anchor="middle" fill="#e6defc" font-size="19">Processo, plataforma, segurança ou estratégia de software</text>
+  <line x1="700" y1="236" x2="700" y2="262" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,274 690,256 710,256" fill="#8f7bf0"/>
+
+  <!-- 2 Triagem -->
+  <rect x="350" y="280" width="700" height="100" rx="18" fill="#5b3df0"/>
+  <text x="700" y="320" text-anchor="middle" fill="#ffffff" font-size="27" font-weight="bold">2. TRIAGEM — ADVISORY-MASTER</text>
+  <text x="700" y="350" text-anchor="middle" fill="#e6defc" font-size="19">Chefe de Engenharia da banca: identifica o(s) especialista(s)</text>
+  <text x="700" y="372" text-anchor="middle" fill="#e6defc" font-size="19">relevante(s) para a questão</text>
+  <line x1="700" y1="380" x2="700" y2="406" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,418 690,400 710,400" fill="#8f7bf0"/>
+
+  <!-- Decisao -->
+  <polygon points="700,424 995,518 700,612 405,518" fill="#3d2a10" stroke="#f0a13d" stroke-width="3"/>
+  <text x="700" y="506" text-anchor="middle" fill="#ffffff" font-size="25" font-weight="bold">QUAL O CAMINHO?</text>
+  <text x="700" y="536" text-anchor="middle" fill="#f5d9ae" font-size="19">domínio único · vários domínios · stack profunda</text>
+
+  <!-- Saida lateral esquerda: resposta direta -->
+  <rect x="30" y="459" width="340" height="118" rx="18" fill="#2a2145" stroke="#f0a13d" stroke-width="2"/>
+  <text x="200" y="497" text-anchor="middle" fill="#ffffff" font-size="21" font-weight="bold">RESPOSTA DIRETA</text>
+  <text x="200" y="525" text-anchor="middle" fill="#cfc4f5" font-size="16">Domínio único: o master responde</text>
+  <text x="200" y="549" text-anchor="middle" fill="#cfc4f5" font-size="16">sem delegar, no padrão dos especialistas</text>
+  <line x1="370" y1="518" x2="393" y2="518" stroke="#f0a13d" stroke-width="4"/>
+  <polygon points="405,518 387,508 387,528" fill="#f0a13d"/>
+
+  <!-- Saida lateral direita: arquitetos -->
+  <rect x="1030" y="459" width="340" height="118" rx="18" fill="#2a2145" stroke="#f0a13d" stroke-width="2"/>
+  <text x="1200" y="497" text-anchor="middle" fill="#ffffff" font-size="21" font-weight="bold">ARQUITETOS DE STACK</text>
+  <text x="1200" y="525" text-anchor="middle" fill="#f5d9ae" font-size="16">Implementação técnica profunda na stack</text>
+  <text x="1200" y="549" text-anchor="middle" fill="#cfc4f5" font-size="15">java-architect · dotnet-architect</text>
+  <text x="1200" y="569" text-anchor="middle" fill="#cfc4f5" font-size="15">ai-solution-architect · solution-architect</text>
+  <line x1="995" y1="518" x2="1018" y2="518" stroke="#f0a13d" stroke-width="4"/>
+  <polygon points="1030,518 1012,508 1012,528" fill="#f0a13d"/>
+
+  <!-- Resposta direta -> sintese (tracejado) -->
+  <path d="M200 577 L200 592 L16 592 L16 1006 L388 1006" stroke="#3ec9b2" stroke-width="3" fill="none" stroke-dasharray="8 7"/>
+  <polygon points="400,1006 382,996 382,1016" fill="#3ec9b2"/>
+
+  <!-- Fork para especialistas -->
+  <text x="722" y="642" fill="#b9a8e8" font-size="20" font-weight="bold">VÁRIOS DOMÍNIOS</text>
+  <path d="M700 612 L700 664 M185 664 L1190 664 M185 664 L185 684 M520 664 L520 684 M855 664 L855 684 M1190 664 L1190 684" stroke="#8f7bf0" stroke-width="4" fill="none"/>
+  <polygon points="185,696 175,678 195,678" fill="#8f7bf0"/>
+  <polygon points="520,696 510,678 530,678" fill="#8f7bf0"/>
+  <polygon points="855,696 845,678 865,678" fill="#8f7bf0"/>
+  <polygon points="1190,696 1180,678 1200,678" fill="#8f7bf0"/>
+
+  <!-- Especialistas em paralelo -->
+  <rect x="30" y="702" width="310" height="104" rx="18" fill="#2a2145" stroke="#0e9f8a" stroke-width="2"/>
+  <text x="185" y="740" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">ADVISORY-PLATFORM</text>
+  <text x="185" y="768" text-anchor="middle" fill="#cfc4f5" font-size="15">DevEx e plataforma interna</text>
+  <text x="185" y="790" text-anchor="middle" fill="#cfc4f5" font-size="15">Ferramental de IA · métricas SPACE</text>
+
+  <rect x="365" y="702" width="310" height="104" rx="18" fill="#2a2145" stroke="#0e9f8a" stroke-width="2"/>
+  <text x="520" y="740" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">ADVISORY-SECURITY</text>
+  <text x="520" y="768" text-anchor="middle" fill="#cfc4f5" font-size="15">DevSecOps e segurança de pipeline</text>
+  <text x="520" y="790" text-anchor="middle" fill="#cfc4f5" font-size="15">LGPD/GDPR · governança de IA</text>
+
+  <rect x="700" y="702" width="310" height="104" rx="18" fill="#2a2145" stroke="#0e9f8a" stroke-width="2"/>
+  <text x="855" y="740" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">ADVISORY-QA</text>
+  <text x="855" y="768" text-anchor="middle" fill="#cfc4f5" font-size="15">Estratégia e automação de testes</text>
+  <text x="855" y="790" text-anchor="middle" fill="#cfc4f5" font-size="15">Quality gates · performance/carga</text>
+
+  <rect x="1035" y="702" width="310" height="104" rx="18" fill="#2a2145" stroke="#0e9f8a" stroke-width="2"/>
+  <text x="1190" y="740" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">ADVISORY-STRATEGY</text>
+  <text x="1190" y="768" text-anchor="middle" fill="#cfc4f5" font-size="15">Estratégia executiva e ROI</text>
+  <text x="1190" y="790" text-anchor="middle" fill="#cfc4f5" font-size="15">Métricas DORA · adoção de IA por ondas</text>
+
+  <!-- Convergencia -->
+  <path d="M185 806 L185 842 M520 806 L520 842 M855 806 L855 842 M1190 806 L1190 842 M185 842 L1190 842" stroke="#3ec9b2" stroke-width="4" fill="none"/>
+  <text x="1010" y="872" text-anchor="middle" fill="#7fd8c9" font-size="20" font-style="italic">em paralelo</text>
+  <line x1="700" y1="842" x2="700" y2="884" stroke="#3ec9b2" stroke-width="4"/>
+  <polygon points="700,896 690,878 710,878" fill="#3ec9b2"/>
+
+  <!-- 3 Sintese -->
+  <rect x="400" y="902" width="600" height="104" rx="18" fill="#5b3df0"/>
+  <text x="700" y="942" text-anchor="middle" fill="#ffffff" font-size="27" font-weight="bold">3. SÍNTESE — ADVISORY-MASTER</text>
+  <text x="700" y="972" text-anchor="middle" fill="#e6defc" font-size="19">Uma recomendação coordenada e única</text>
+  <text x="700" y="994" text-anchor="middle" fill="#e6defc" font-size="19">Prática e orientada a decisão, em português</text>
+  <line x1="700" y1="1006" x2="700" y2="1032" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,1044 690,1026 710,1026" fill="#8f7bf0"/>
+
+  <!-- Recomendacao final -->
+  <rect x="400" y="1050" width="600" height="104" rx="18" fill="#0e9f8a"/>
+  <text x="700" y="1090" text-anchor="middle" fill="#ffffff" font-size="27" font-weight="bold">RECOMENDAÇÃO FINAL</text>
+  <text x="700" y="1120" text-anchor="middle" fill="#dffaf3" font-size="18">Relatório: artefatos produzidos, hipóteses assumidas,</text>
+  <text x="700" y="1144" text-anchor="middle" fill="#dffaf3" font-size="18">pendências e próximos passos</text>
+
+  <!-- Contexto transversal -->
+  <rect x="110" y="1194" width="1180" height="118" rx="18" fill="#1d1830" stroke="#8f7bf0" stroke-width="2" stroke-dasharray="12 8"/>
+  <text x="700" y="1234" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="bold">CONTEXTO — TRANSVERSAL (todas as etapas)</text>
+  <text x="700" y="1266" text-anchor="middle" fill="#cfc4f5" font-size="18">Contexto do projeto/cliente não está claro? O master pergunta ou assume explicitamente</text>
+  <text x="700" y="1290" text-anchor="middle" fill="#cfc4f5" font-size="18">— a banca é genérica e não presume nada específico de nenhum cliente</text>
+
+  <text x="700" y="1362" text-anchor="middle" fill="#6f639f" font-size="18">Banca Advisory — genérica, para qualquer projeto · 1 master + 4 especialistas advisory-*</text>
+  <text x="700" y="1392" text-anchor="middle" fill="#6f639f" font-size="16">Nota: a HDI Seguros tem banca própria (devex-platform-senior, devsecops-governance-senior,</text>
+  <text x="700" y="1416" text-anchor="middle" fill="#6f639f" font-size="16">digital-transformation-exec, insurance-domain-senior) — questões de HDI vão para lá, não para esta banca.</text>
+</svg>
