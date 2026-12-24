@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1330" viewBox="0 0 1400 1330" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1400" height="1330" fill="#14101f"/>
+  <text x="700" y="70" text-anchor="middle" fill="#ffffff" font-size="46" font-weight="bold">Squad de Arquitetura</text>
+  <text x="700" y="114" text-anchor="middle" fill="#b9a8e8" font-size="25">Da demanda multi-stack à recomendação única — coordenação via Kanban</text>
+
+  <!-- 1 Demanda -->
+  <rect x="390" y="150" width="620" height="102" rx="18" fill="#5b3df0"/>
+  <text x="700" y="184" text-anchor="middle" fill="#ffffff" font-size="26" font-weight="bold">1. DEMANDA MULTI-STACK / TRANSVERSAL</text>
+  <text x="700" y="214" text-anchor="middle" fill="#e6defc" font-size="19">solution-architect (coordenador) recebe</text>
+  <text x="700" y="240" text-anchor="middle" fill="#e6defc" font-size="19">Múltiplos sistemas, times ou stacks</text>
+  <line x1="700" y1="252" x2="700" y2="278" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,290 690,272 710,272" fill="#8f7bf0"/>
+
+  <!-- 2 Analise -->
+  <rect x="340" y="296" width="720" height="126" rx="18" fill="#2a2145" stroke="#5b3df0" stroke-width="2"/>
+  <text x="700" y="330" text-anchor="middle" fill="#ffffff" font-size="25" font-weight="bold">2. ANÁLISE E DECOMPOSIÇÃO — Coordenador</text>
+  <text x="700" y="360" text-anchor="middle" fill="#cfc4f5" font-size="18">Evidência antes de opinião: inspeciona o projeto real e cita arquivos</text>
+  <text x="700" y="386" text-anchor="middle" fill="#cfc4f5" font-size="18">Levanta negócio, requisitos funcionais e não funcionais e restrições</text>
+  <text x="700" y="412" text-anchor="middle" fill="#cfc4f5" font-size="18">Decompõe o pedido em sub-tarefas delimitadas</text>
+  <line x1="700" y1="422" x2="700" y2="448" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,460 690,442 710,442" fill="#8f7bf0"/>
+
+  <!-- 3 Kanban -->
+  <rect x="340" y="466" width="720" height="138" rx="18" fill="#5b3df0"/>
+  <text x="700" y="500" text-anchor="middle" fill="#ffffff" font-size="26" font-weight="bold">3. DELEGAÇÃO VIA KANBAN — board arquitetura</text>
+  <text x="700" y="530" text-anchor="middle" fill="#e6defc" font-size="18">Uma task por sub-tarefa, com --assignee no especialista certo</text>
+  <text x="700" y="556" text-anchor="middle" fill="#e6defc" font-size="18">Template: objetivo, contexto, evidências, escopo, fora do escopo,</text>
+  <text x="700" y="582" text-anchor="middle" fill="#e6defc" font-size="18">restrições, entregável e critérios de aceitação · --parent se houver dependência</text>
+
+  <!-- branch to specialists -->
+  <path d="M290 640 L290 620 M700 640 L700 620 M1110 640 L1110 620 M290 620 L1110 620 M700 604 L700 620" stroke="#3ec9b2" stroke-width="4" fill="none"/>
+  <polygon points="290,652 280,634 300,634" fill="#3ec9b2"/>
+  <polygon points="700,652 690,634 710,634" fill="#3ec9b2"/>
+  <polygon points="1110,652 1100,634 1120,634" fill="#3ec9b2"/>
+
+  <!-- 4 specialists -->
+  <rect x="90" y="658" width="400" height="110" rx="18" fill="#2a2145" stroke="#0e9f8a" stroke-width="2"/>
+  <text x="290" y="694" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="bold">4. JAVA-ARCHITECT</text>
+  <text x="290" y="722" text-anchor="middle" fill="#cfc4f5" font-size="17">JVM, Spring/Spring Boot, JPA/Hibernate</text>
+  <text x="290" y="748" text-anchor="middle" fill="#cfc4f5" font-size="17">e modernização Java</text>
+  <rect x="500" y="658" width="400" height="110" rx="18" fill="#2a2145" stroke="#0e9f8a" stroke-width="2"/>
+  <text x="700" y="694" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="bold">4. DOTNET-ARCHITECT</text>
+  <text x="700" y="722" text-anchor="middle" fill="#cfc4f5" font-size="17">C#, ASP.NET Core, EF Core, Azure</text>
+  <text x="700" y="748" text-anchor="middle" fill="#cfc4f5" font-size="17">e modernização de .NET Framework</text>
+  <rect x="910" y="658" width="400" height="110" rx="18" fill="#2a2145" stroke="#0e9f8a" stroke-width="2"/>
+  <text x="1110" y="694" text-anchor="middle" fill="#ffffff" font-size="21" font-weight="bold">4. AI-SOLUTION-ARCHITECT</text>
+  <text x="1110" y="722" text-anchor="middle" fill="#cfc4f5" font-size="17">LLM, RAG, agentes, MCP</text>
+  <text x="1110" y="748" text-anchor="middle" fill="#cfc4f5" font-size="17">e governança de IA</text>
+  <text x="495" y="800" text-anchor="middle" fill="#3ec9b2" font-size="20" font-style="italic">em paralelo</text>
+  <text x="905" y="800" text-anchor="middle" fill="#3ec9b2" font-size="20" font-style="italic">em paralelo</text>
+
+  <!-- retorno / bloqueio -->
+  <path d="M90 713 L48 713 L48 535 L328 535" stroke="#f0a13d" stroke-width="4" fill="none" stroke-dasharray="10 8"/>
+  <polygon points="340,535 322,525 322,545" fill="#f0a13d"/>
+  <text x="34" y="630" fill="#f0a13d" font-size="18" font-weight="bold" transform="rotate(-90 34 630)" text-anchor="middle">CONTEXTO INSUFICIENTE / FORA DO ESCOPO — pergunta ou bloqueio; coordenador re-roteia</text>
+
+  <!-- merge to consolidation -->
+  <path d="M290 768 L290 824 M700 768 L700 824 M1110 768 L1110 824 M290 824 L1110 824" stroke="#8f7bf0" stroke-width="4" fill="none"/>
+  <line x1="700" y1="824" x2="700" y2="840" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,852 690,834 710,834" fill="#8f7bf0"/>
+
+  <!-- 5 Consolidacao -->
+  <rect x="340" y="858" width="720" height="126" rx="18" fill="#5b3df0"/>
+  <text x="700" y="892" text-anchor="middle" fill="#ffffff" font-size="26" font-weight="bold">5. CONSOLIDAÇÃO — Coordenador</text>
+  <text x="700" y="922" text-anchor="middle" fill="#e6defc" font-size="18">Preserva os pareceres na íntegra · identifica concordâncias e divergências</text>
+  <text x="700" y="948" text-anchor="middle" fill="#e6defc" font-size="18">Resolve conflitos com justificativa técnica, não por hierarquia</text>
+  <text x="700" y="974" text-anchor="middle" fill="#e6defc" font-size="18">Nunca oculta riscos nem atribui o que o especialista não afirmou</text>
+  <line x1="700" y1="984" x2="700" y2="1010" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,1022 690,1004 710,1004" fill="#8f7bf0"/>
+
+  <!-- 6 Recomendacao -->
+  <rect x="390" y="1028" width="620" height="110" rx="18" fill="#0e9f8a"/>
+  <text x="700" y="1064" text-anchor="middle" fill="#ffffff" font-size="27" font-weight="bold">6. RECOMENDAÇÃO ÚNICA</text>
+  <text x="700" y="1094" text-anchor="middle" fill="#dffaf3" font-size="18">Alternativas (2 a 4) comparadas · recomendação justificada</text>
+  <text x="700" y="1120" text-anchor="middle" fill="#dffaf3" font-size="18">RNFs e segurança · plano incremental e validável · próximos passos</text>
+
+  <!-- Transversal -->
+  <rect x="110" y="1170" width="1180" height="92" rx="18" fill="#1d1830" stroke="#8f7bf0" stroke-width="2" stroke-dasharray="12 8"/>
+  <text x="700" y="1204" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="bold">TRANSVERSAL (todas as etapas)</text>
+  <text x="700" y="1234" text-anchor="middle" fill="#cfc4f5" font-size="18">Fatos, inferências e hipóteses separados · segurança por padrão · sem A2A nativo: entre perfis, só Kanban</text>
+
+  <text x="700" y="1300" text-anchor="middle" fill="#6f639f" font-size="19">Squad de Arquitetura — 4 perfis Hermes · solution-architect coordena · java, .NET e IA aprofundam</text>
+</svg>

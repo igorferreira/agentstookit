@@ -1,0 +1,22 @@
+%% Squad de Arquitetura — fluxograma (4 perfis Hermes, coordenação via Kanban)
+flowchart TD
+    A["1. DEMANDA MULTI-STACK / TRANSVERSAL<br/>solution-architect (coordenador) recebe<br/>Múltiplos sistemas, times ou stacks — ou escolha de plataforma"] --> B
+    B["2. ANÁLISE E DECOMPOSIÇÃO — Coordenador<br/>Evidência antes de opinião: inspeciona o projeto real e cita arquivos<br/>Levanta negócio, requisitos funcionais e não funcionais e restrições<br/>Decompõe o pedido em sub-tarefas delimitadas"] --> C
+    C["3. DELEGAÇÃO VIA KANBAN — board arquitetura<br/>Uma task por sub-tarefa, com --assignee no especialista certo<br/>Template: objetivo, contexto, evidências, escopo, fora do escopo,<br/>restrições, entregável e critérios de aceitação<br/>--parent quando uma task depende de outra"] --> D
+    C --> E
+    C --> F
+    D["4. JAVA-ARCHITECT<br/>Profundidade Java: JVM, Spring/Spring Boot,<br/>JPA/Hibernate e modernização Java"]
+    E["4. DOTNET-ARCHITECT<br/>Profundidade .NET: C#, ASP.NET Core, EF Core,<br/>Azure e modernização de .NET Framework"]
+    F["4. AI-SOLUTION-ARCHITECT<br/>Profundidade de IA: LLM, RAG, agentes,<br/>MCP e governança de IA"]
+    D --> G
+    E --> G
+    F --> G
+    D -. "Contexto insuficiente ou fora do escopo:<br/>pergunta específica / bloqueio no Kanban<br/>e o coordenador re-roteia" .-> C
+    E -. "idem" .-> C
+    F -. "idem" .-> C
+    G["5. CONSOLIDAÇÃO — Coordenador<br/>Preserva os pareceres na íntegra · identifica concordâncias e divergências<br/>Resolve conflitos com justificativa técnica, não por hierarquia<br/>Nunca oculta riscos nem atribui o que o especialista não afirmou"] --> H
+    H["6. RECOMENDAÇÃO ÚNICA<br/>Alternativas (2 a 4) comparadas · recomendação justificada<br/>RNFs e segurança · plano incremental e validável · próximos passos"]
+
+    T["TRANSVERSAL (todas as etapas):<br/>fatos, inferências e hipóteses sempre separados e rotulados;<br/>segurança por padrão; sem A2A nativo no Hermes — a comunicação<br/>entre perfis é o Kanban (delegate_task é só subagente interno)"]
+    T -.-> B
+    T -.-> G
