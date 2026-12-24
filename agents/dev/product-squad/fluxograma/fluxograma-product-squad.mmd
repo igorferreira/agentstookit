@@ -1,0 +1,30 @@
+%% Product Squad — fluxograma em Mermaid COM os guard rails propostos (aguardando aprovação do Igor)
+flowchart TD
+    A["1. INTAKE — Lead<br/>Recebe a demanda e organiza o ponto de partida"] --> B{"GR1 — Material suficiente<br/>para começar?"}
+    B -- "Não" --> B1["Perguntas ao cliente<br/>Demanda ESTACIONADA"] --> A
+    B -- "Sim" --> C
+    B -- "Sim" --> D
+    C["2. DISCOVERY<br/>Entende o cliente, o problema e a história"] --> E
+    D["2. PESQUISA DE MERCADO<br/>Concorrentes e referências — sempre com fontes"] --> E
+    E["3. ESTRATÉGIA DE NEGÓCIO<br/>Personas, proposta de valor e viabilidade"] --> F
+    E --> G
+    E --> H
+    F["4. MARCA<br/>Identidade e direções visuais (v1: sem logo final)"] --> I
+    G["4. UX DESIGN<br/>Fluxos, telas e experiência"] --> I
+    H["4. MARKETING / GTM<br/>Plano e copy base (v1: sem executar campanha)"] --> I
+    I["5. PRD WRITER<br/>Escreve o PRD completo e a demanda"] --> J
+    J{"6. VALIDATOR (gate)<br/>Agente separado: não valida o próprio trabalho"}
+    J -- "REPROVADO (1ª a 3ª vez)" --> I
+    J -- "3 reprovações" --> J1["GR2 — BLOQUEADO<br/>Escala para decisão humana (Lead / Igor)"]
+    J -- "APROVADO" --> K{"GR3 — Material do cliente<br/>autorizado? (fotos, logo, depoimentos)"}
+    K -- "Não" --> K1["Pedir autorização ao cliente<br/>Pacote fica retido"] --> J
+    K -- "Sim" --> L{"GR4 — CHECKPOINT HUMANO<br/>Igor aprova o PRD?"}
+    L -- "Não / ajustes" --> I
+    L -- "Sim" --> M
+    M["7. HANDOFF — PACOTE COMPLETO<br/>Dossiê · Mercado · Personas · Marca · Marketing<br/>Fluxos e telas · prd.md · demanda.md"] --> N
+    N["DEV SQUAD CONSTRÓI<br/>PO entra direto nas histórias, sem recomeçar"]
+
+    GR5["GR5 — TRANSVERSAL (todas as etapas):<br/>nada inventado — preço, prazo e garantia só com fonte;<br/>tudo rotulado como fato, inferência ou a confirmar"]
+    GR5 -.-> C
+    GR5 -.-> E
+    GR5 -.-> I

@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="2280" viewBox="0 0 1400 2280" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1400" height="2280" fill="#14101f"/>
+  <text x="700" y="70" text-anchor="middle" fill="#ffffff" font-size="46" font-weight="bold">Product Squad</text>
+  <text x="700" y="114" text-anchor="middle" fill="#b9a8e8" font-size="25">Fluxograma com guard rails — do problema ao PRD pronto para construir</text>
+
+  <!-- 1 Intake -->
+  <rect x="450" y="150" width="500" height="86" rx="18" fill="#5b3df0"/>
+  <text x="700" y="188" text-anchor="middle" fill="#ffffff" font-size="27" font-weight="bold">1. INTAKE — Lead</text>
+  <text x="700" y="218" text-anchor="middle" fill="#e6defc" font-size="19">Recebe a demanda e organiza o ponto de partida</text>
+  <line x1="700" y1="236" x2="700" y2="262" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,274 690,256 710,256" fill="#8f7bf0"/>
+
+  <!-- GR1 diamond -->
+  <polygon points="700,282 995,374 700,466 405,374" fill="#3d2a10" stroke="#f0a13d" stroke-width="3"/>
+  <text x="700" y="360" text-anchor="middle" fill="#ffffff" font-size="25" font-weight="bold">GR1 — Material suficiente</text>
+  <text x="700" y="392" text-anchor="middle" fill="#f5d9ae" font-size="20">para começar?</text>
+  <!-- GR1 nao loop -->
+  <path d="M405 374 L90 374 L90 193 L438 193" stroke="#f0a13d" stroke-width="4" fill="none" stroke-dasharray="10 8"/>
+  <polygon points="450,193 432,183 432,203" fill="#f0a13d"/>
+  <text x="76" y="290" fill="#f0a13d" font-size="19" font-weight="bold" transform="rotate(-90 76 290)" text-anchor="middle">NÃO — perguntas ao cliente · demanda ESTACIONADA</text>
+  <text x="722" y="500" fill="#b9a8e8" font-size="20" font-weight="bold">SIM</text>
+  <line x1="700" y1="466" x2="700" y2="502" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,514 690,496 710,496" fill="#8f7bf0"/>
+
+  <!-- 2 parallel -->
+  <rect x="110" y="520" width="530" height="86" rx="18" fill="#2a2145" stroke="#5b3df0" stroke-width="2"/>
+  <text x="375" y="558" text-anchor="middle" fill="#ffffff" font-size="25" font-weight="bold">2. DISCOVERY</text>
+  <text x="375" y="588" text-anchor="middle" fill="#cfc4f5" font-size="18">Entende o cliente, o problema e a história</text>
+  <rect x="760" y="520" width="530" height="86" rx="18" fill="#2a2145" stroke="#5b3df0" stroke-width="2"/>
+  <text x="1025" y="558" text-anchor="middle" fill="#ffffff" font-size="25" font-weight="bold">2. PESQUISA DE MERCADO</text>
+  <text x="1025" y="588" text-anchor="middle" fill="#cfc4f5" font-size="18">Concorrentes e referências — sempre com fontes</text>
+  <text x="700" y="572" text-anchor="middle" fill="#b9a8e8" font-size="21" font-style="italic">em paralelo</text>
+  <path d="M375 606 L375 640 M1025 606 L1025 640 M375 640 L1025 640" stroke="#8f7bf0" stroke-width="4" fill="none"/>
+  <line x1="700" y1="640" x2="700" y2="656" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,668 690,650 710,650" fill="#8f7bf0"/>
+
+  <!-- 3 Business -->
+  <rect x="450" y="674" width="500" height="86" rx="18" fill="#2a2145" stroke="#5b3df0" stroke-width="2"/>
+  <text x="700" y="712" text-anchor="middle" fill="#ffffff" font-size="25" font-weight="bold">3. ESTRATÉGIA DE NEGÓCIO</text>
+  <text x="700" y="742" text-anchor="middle" fill="#cfc4f5" font-size="18">Personas, proposta de valor e viabilidade</text>
+  <line x1="700" y1="760" x2="700" y2="796" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,808 690,790 710,790" fill="#8f7bf0"/>
+
+  <!-- 4 trio -->
+  <rect x="40" y="814" width="400" height="92" rx="18" fill="#2a2145" stroke="#0e9f8a" stroke-width="2"/>
+  <text x="240" y="852" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="bold">4. MARCA</text>
+  <text x="240" y="882" text-anchor="middle" fill="#cfc4f5" font-size="17">Guia e direções visuais (v1: sem logo final)</text>
+  <rect x="500" y="814" width="400" height="92" rx="18" fill="#2a2145" stroke="#0e9f8a" stroke-width="2"/>
+  <text x="700" y="852" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="bold">4. UX DESIGN</text>
+  <text x="700" y="882" text-anchor="middle" fill="#cfc4f5" font-size="17">Fluxos, telas e experiência</text>
+  <rect x="960" y="814" width="400" height="92" rx="18" fill="#2a2145" stroke="#0e9f8a" stroke-width="2"/>
+  <text x="1160" y="852" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="bold">4. MARKETING / GTM</text>
+  <text x="1160" y="882" text-anchor="middle" fill="#cfc4f5" font-size="17">Plano e copy base (v1: sem campanha)</text>
+  <text x="700" y="940" text-anchor="middle" fill="#7fd8c9" font-size="20" font-style="italic">em paralelo</text>
+  <path d="M240 906 L240 956 M700 906 L700 956 M1160 906 L1160 956 M240 956 L1160 956" stroke="#3ec9b2" stroke-width="4" fill="none"/>
+  <line x1="700" y1="956" x2="700" y2="972" stroke="#3ec9b2" stroke-width="4"/>
+  <polygon points="700,984 690,966 710,966" fill="#3ec9b2"/>
+
+  <!-- 5 PRD -->
+  <rect x="450" y="990" width="500" height="86" rx="18" fill="#5b3df0"/>
+  <text x="700" y="1028" text-anchor="middle" fill="#ffffff" font-size="27" font-weight="bold">5. PRD WRITER</text>
+  <text x="700" y="1058" text-anchor="middle" fill="#e6defc" font-size="19">Escreve o PRD completo e a demanda</text>
+  <line x1="700" y1="1076" x2="700" y2="1112" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,1124 690,1106 710,1106" fill="#8f7bf0"/>
+
+  <!-- 6 Validator diamond -->
+  <polygon points="700,1132 995,1224 700,1316 405,1224" fill="#3d2a10" stroke="#f0a13d" stroke-width="3"/>
+  <text x="700" y="1210" text-anchor="middle" fill="#ffffff" font-size="25" font-weight="bold">6. VALIDATOR (gate)</text>
+  <text x="700" y="1240" text-anchor="middle" fill="#f5d9ae" font-size="18">Agente separado: não valida o próprio trabalho</text>
+  <!-- reprovado loop -->
+  <path d="M405 1224 L170 1224 L170 1018 L438 1018" stroke="#f0a13d" stroke-width="4" fill="none" stroke-dasharray="10 8"/>
+  <polygon points="450,1018 432,1008 432,1028" fill="#f0a13d"/>
+  <text x="156" y="1130" fill="#f0a13d" font-size="19" font-weight="bold" transform="rotate(-90 156 1130)" text-anchor="middle">REPROVADO (até 3x) — volta ao PRD</text>
+  <!-- GR2 box -->
+  <rect x="1030" y="1181" width="340" height="86" rx="18" fill="#4a1420" stroke="#f03d5c" stroke-width="2"/>
+  <text x="1200" y="1217" text-anchor="middle" fill="#ffffff" font-size="21" font-weight="bold">GR2 — BLOQUEADO</text>
+  <text x="1200" y="1245" text-anchor="middle" fill="#f5b8c4" font-size="16">3 reprovações: escala p/ decisão humana</text>
+  <line x1="995" y1="1224" x2="1018" y2="1224" stroke="#f03d5c" stroke-width="4"/>
+  <polygon points="1030,1224 1012,1214 1012,1234" fill="#f03d5c"/>
+  <text x="722" y="1350" fill="#b9a8e8" font-size="20" font-weight="bold">APROVADO</text>
+  <line x1="700" y1="1316" x2="700" y2="1352" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,1364 690,1346 710,1346" fill="#8f7bf0"/>
+
+  <!-- GR3 box -->
+  <rect x="400" y="1370" width="600" height="86" rx="18" fill="#3d2a10" stroke="#f0a13d" stroke-width="3"/>
+  <text x="700" y="1406" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="bold">GR3 — Material do cliente autorizado?</text>
+  <text x="700" y="1434" text-anchor="middle" fill="#f5d9ae" font-size="18">Fotos, logo e depoimentos com autorização de uso</text>
+  <!-- GR3 nao -->
+  <rect x="1030" y="1370" width="340" height="86" rx="18" fill="#2a2145" stroke="#f0a13d" stroke-width="2"/>
+  <text x="1200" y="1406" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">NÃO — pedir autorização</text>
+  <text x="1200" y="1434" text-anchor="middle" fill="#f5d9ae" font-size="16">Pacote retido até autorizar</text>
+  <line x1="1000" y1="1413" x2="1018" y2="1413" stroke="#f0a13d" stroke-width="4"/>
+  <polygon points="1030,1413 1012,1403 1012,1423" fill="#f0a13d"/>
+  <path d="M1200 1456 L1200 1500 L712 1500" stroke="#f0a13d" stroke-width="3" fill="none" stroke-dasharray="8 7"/>
+  <text x="722" y="1492" fill="#b9a8e8" font-size="20" font-weight="bold">SIM</text>
+  <line x1="700" y1="1456" x2="700" y2="1492" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,1504 690,1486 710,1486" fill="#8f7bf0"/>
+
+  <!-- GR4 diamond -->
+  <polygon points="700,1512 995,1604 700,1696 405,1604" fill="#123a2e" stroke="#3ec9b2" stroke-width="3"/>
+  <text x="700" y="1590" text-anchor="middle" fill="#ffffff" font-size="25" font-weight="bold">GR4 — CHECKPOINT HUMANO</text>
+  <text x="700" y="1620" text-anchor="middle" fill="#b8f5e6" font-size="20">Igor aprova o PRD?</text>
+  <!-- GR4 nao loop -->
+  <path d="M405 1604 L250 1604 L250 1050 L438 1050" stroke="#3ec9b2" stroke-width="4" fill="none" stroke-dasharray="10 8"/>
+  <polygon points="450,1050 432,1040 432,1060" fill="#3ec9b2"/>
+  <text x="236" y="1330" fill="#3ec9b2" font-size="19" font-weight="bold" transform="rotate(-90 236 1330)" text-anchor="middle">NÃO / AJUSTES — volta ao PRD Writer</text>
+  <text x="722" y="1730" fill="#b9a8e8" font-size="20" font-weight="bold">SIM</text>
+  <line x1="700" y1="1696" x2="700" y2="1732" stroke="#3ec9b2" stroke-width="4"/>
+  <polygon points="700,1744 690,1726 710,1726" fill="#3ec9b2"/>
+
+  <!-- 7 Handoff -->
+  <rect x="400" y="1750" width="600" height="120" rx="18" fill="#0e9f8a"/>
+  <text x="700" y="1792" text-anchor="middle" fill="#ffffff" font-size="27" font-weight="bold">7. HANDOFF — PACOTE COMPLETO</text>
+  <text x="700" y="1824" text-anchor="middle" fill="#dffaf3" font-size="18">Dossiê · Mercado · Personas · Marca · Marketing</text>
+  <text x="700" y="1850" text-anchor="middle" fill="#dffaf3" font-size="18">Fluxos e telas · prd.md · demanda.md</text>
+  <line x1="700" y1="1870" x2="700" y2="1906" stroke="#3ec9b2" stroke-width="4"/>
+  <polygon points="700,1918 690,1900 710,1900" fill="#3ec9b2"/>
+
+  <!-- 8 Dev Squad -->
+  <rect x="450" y="1924" width="500" height="86" rx="18" fill="#2a2145" stroke="#ffffff" stroke-width="2"/>
+  <text x="700" y="1962" text-anchor="middle" fill="#ffffff" font-size="27" font-weight="bold">DEV SQUAD CONSTRÓI</text>
+  <text x="700" y="1992" text-anchor="middle" fill="#cfc4f5" font-size="18">PO entra direto nas histórias, sem recomeçar</text>
+
+  <!-- GR5 banner -->
+  <rect x="110" y="2050" width="1180" height="104" rx="18" fill="#1d1830" stroke="#8f7bf0" stroke-width="2" stroke-dasharray="12 8"/>
+  <text x="700" y="2090" text-anchor="middle" fill="#ffffff" font-size="23" font-weight="bold">GR5 — TRANSVERSAL (todas as etapas)</text>
+  <text x="700" y="2122" text-anchor="middle" fill="#cfc4f5" font-size="19">Nada inventado: preço, prazo e garantia só com fonte · tudo rotulado fato, inferência ou a confirmar</text>
+
+  <text x="700" y="2210" text-anchor="middle" fill="#6f639f" font-size="19">Product Squad — pensar o produto antes de construir · 9 agentes · modo expresso e modo loop</text>
+</svg>
