@@ -1,0 +1,53 @@
+flowchart TD
+    A["1. Pergunta / exame do usuário<br/>Questão de saúde, treino ou exame compartilhado"]
+    B["2. TRIAGEM — saude-master (Diretor Clínico)<br/>Lê o caso completo e os exames antes de decidir quem aciona<br/>Sem dados, sem recomendação clínica — pede os exames primeiro"]
+    C{"Sinais de risco agudo?"}
+    ALERT["ALERTA — EMERGÊNCIA<br/>Atendimento profissional imediato,<br/>antes de coordenar a banca"]
+    D{"Qual é o domínio da pergunta?"}
+    HPB["HÁBITOS / PERFORMANCE — health-performance-board<br/>Sono, treino, nutrição, recuperação,<br/>produtividade e métricas do dia a dia"]
+    BANCA["CLÍNICO / EXAMES — banca saude (agente saude)<br/>Exames de sangue, marcadores clínicos<br/>e avaliação multidisciplinar"]
+    E{"Triagem geral resolve?<br/>Sem exigir profundidade de especialidade"}
+    DIRETO["SIM — RESPONDE DIRETO<br/>saude-master responde só a triagem geral"]
+    subgraph PAR["3. ESPECIALISTAS DA BANCA — em paralelo, via Agent, um por especialidade envolvida"]
+        S1["Cardiologista<br/>saude-cardiologista"]
+        S2["Nutrólogo<br/>saude-nutrologo"]
+        S3["Endocrinologista<br/>saude-endocrinologista"]
+        S4["Preparador Físico<br/>saude-preparador-fisico"]
+        S5["Psicólogo Esportivo<br/>saude-psicologo-esportivo"]
+        S6["Ortopedista<br/>saude-ortopedista"]
+        S7["Fisioterapeuta<br/>saude-fisioterapeuta"]
+        S8["Urologista<br/>saude-urologista"]
+        S9["Psiquiatra<br/>saude-psiquiatra"]
+        S10["Gastroenterologista<br/>saude-gastroenterologista"]
+        S11["Clínico Geral<br/>saude-clinico-geral"]
+        S12["Medicina Esportiva<br/>saude-medicina-esportiva"]
+    end
+    F["4. SÍNTESE COORDENADA — saude-master<br/>Consensos, divergências e riscos agregados dos pareceres<br/>Prioridade real de ação: urgente vs. pode esperar"]
+    G["5. RECOMENDAÇÃO FINAL<br/>Próximos passos concretos: exame a repetir,<br/>especialista humano a procurar, ajuste de treino ou dieta"]
+    GR["GUARD RAILS — TRANSVERSAIS (todas as etapas)<br/>Não substitui médico · sem diagnóstico definitivo ·<br/>nenhum parecer inventado em nome de especialista ·<br/>medicina esportiva nunca orienta uso/dose"]
+
+    A --> B --> C
+    C -->|SIM| ALERT
+    C -->|NÃO| D
+    D --> HPB
+    D --> BANCA
+    HPB -.->|responde no seu domínio| G
+    BANCA --> E
+    E -->|SIM| DIRETO
+    DIRETO -.-> F
+    E -->|NÃO — DELEGA| PAR
+    PAR --> F --> G
+    G -.-> GR
+
+    classDef main fill:#5b3df0,color:#fff,stroke:#5b3df0
+    classDef secondary fill:#2a2145,color:#cfc4f5,stroke:#5b3df0
+    classDef parallel fill:#2a2145,color:#cfc4f5,stroke:#0e9f8a
+    classDef gate fill:#3d2a10,color:#f5d9ae,stroke:#f0a13d
+    classDef alert fill:#4a1420,color:#f5b8c4,stroke:#f03d5c
+    classDef success fill:#0e9f8a,color:#fff,stroke:#0e9f8a
+    class A,B,F main
+    class HPB,BANCA,DIRETO secondary
+    class S1,S2,S3,S4,S5,S6,S7,S8,S9,S10,S11,S12 parallel
+    class C,D,E gate
+    class ALERT alert
+    class G success

@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1880" viewBox="0 0 1400 1880" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1400" height="1880" fill="#14101f"/>
+  <text x="700" y="70" text-anchor="middle" fill="#ffffff" font-size="46" font-weight="bold">Squad Saúde — Banca Multidisciplinar</text>
+  <text x="700" y="114" text-anchor="middle" fill="#b9a8e8" font-size="25">Fluxograma — da pergunta ou exame à recomendação coordenada</text>
+
+  <!-- 1 Entrada -->
+  <rect x="450" y="140" width="500" height="84" rx="18" fill="#5b3df0"/>
+  <text x="700" y="176" text-anchor="middle" fill="#ffffff" font-size="26" font-weight="bold">1. PERGUNTA / EXAME DO USUÁRIO</text>
+  <text x="700" y="204" text-anchor="middle" fill="#e6defc" font-size="18">Questão de saúde, treino ou exame compartilhado</text>
+  <line x1="700" y1="224" x2="700" y2="248" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,260 690,242 710,242" fill="#8f7bf0"/>
+
+  <!-- 2 Triagem -->
+  <rect x="350" y="266" width="700" height="96" rx="18" fill="#5b3df0"/>
+  <text x="700" y="302" text-anchor="middle" fill="#ffffff" font-size="27" font-weight="bold">2. TRIAGEM — saude-master (Diretor Clínico)</text>
+  <text x="700" y="330" text-anchor="middle" fill="#e6defc" font-size="18">Lê o caso completo e os exames antes de decidir quem aciona</text>
+  <text x="700" y="352" text-anchor="middle" fill="#e6defc" font-size="18">Sem dados, sem recomendação clínica — pede os exames primeiro</text>
+  <line x1="700" y1="362" x2="700" y2="386" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,398 690,380 710,380" fill="#8f7bf0"/>
+
+  <!-- Risco diamond -->
+  <polygon points="700,404 990,488 700,572 410,488" fill="#3d2a10" stroke="#f0a13d" stroke-width="3"/>
+  <text x="700" y="476" text-anchor="middle" fill="#ffffff" font-size="25" font-weight="bold">Sinais de risco agudo?</text>
+  <text x="700" y="506" text-anchor="middle" fill="#f5d9ae" font-size="19">Dor no peito, sintomas agudos, risco imediato</text>
+  <rect x="1030" y="445" width="340" height="86" rx="18" fill="#4a1420" stroke="#f03d5c" stroke-width="2"/>
+  <text x="1200" y="479" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">ALERTA — EMERGÊNCIA</text>
+  <text x="1200" y="505" text-anchor="middle" fill="#f5b8c4" font-size="15">Atendimento profissional imediato,</text>
+  <text x="1200" y="525" text-anchor="middle" fill="#f5b8c4" font-size="15">antes de coordenar a banca</text>
+  <line x1="990" y1="488" x2="1018" y2="488" stroke="#f03d5c" stroke-width="4"/>
+  <polygon points="1030,488 1012,478 1012,498" fill="#f03d5c"/>
+  <text x="722" y="606" fill="#b9a8e8" font-size="20" font-weight="bold">NÃO</text>
+  <line x1="700" y1="572" x2="700" y2="604" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,616 690,598 710,598" fill="#8f7bf0"/>
+
+  <!-- Dominio diamond -->
+  <polygon points="700,622 990,706 700,790 410,706" fill="#3d2a10" stroke="#f0a13d" stroke-width="3"/>
+  <text x="700" y="694" text-anchor="middle" fill="#ffffff" font-size="25" font-weight="bold">Qual é o domínio da pergunta?</text>
+  <text x="700" y="724" text-anchor="middle" fill="#f5d9ae" font-size="19">Dia a dia e performance, ou clínico e exames?</text>
+  <path d="M360 790 L360 812 M1040 790 L1040 812 M360 812 L1040 812" stroke="#8f7bf0" stroke-width="4" fill="none"/>
+  <line x1="700" y1="812" x2="700" y2="818" stroke="#8f7bf0" stroke-width="4"/>
+
+  <!-- Rotas de dominio -->
+  <rect x="70" y="818" width="580" height="92" rx="18" fill="#2a2145" stroke="#0e9f8a" stroke-width="2"/>
+  <text x="360" y="854" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="bold">HÁBITOS / PERFORMANCE</text>
+  <text x="360" y="882" text-anchor="middle" fill="#cfc4f5" font-size="16">health-performance-board · sono, treino, recuperação, métricas</text>
+  <rect x="750" y="818" width="580" height="92" rx="18" fill="#2a2145" stroke="#5b3df0" stroke-width="2"/>
+  <text x="1040" y="854" text-anchor="middle" fill="#ffffff" font-size="22" font-weight="bold">CLÍNICO / EXAMES — banca saude (agente saude)</text>
+  <text x="1040" y="882" text-anchor="middle" fill="#cfc4f5" font-size="17">Exames de sangue, marcadores clínicos e avaliação multidisciplinar</text>
+  <!-- HPB bypass ate o fim -->
+  <path d="M70 864 L18 864 L18 1596 L388 1596" stroke="#3ec9b2" stroke-width="3" fill="none" stroke-dasharray="8 7"/>
+  <text x="28" y="1582" fill="#3ec9b2" font-size="16" font-weight="bold">responde no seu domínio</text>
+  <!-- banca -> triagem geral -->
+  <path d="M1040 910 L1040 946 L712 946" stroke="#8f7bf0" stroke-width="4" fill="none"/>
+  <line x1="700" y1="946" x2="700" y2="958" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,970 690,952 710,952" fill="#8f7bf0"/>
+
+  <!-- Triagem geral diamond -->
+  <polygon points="700,976 990,1060 700,1144 410,1060" fill="#3d2a10" stroke="#f0a13d" stroke-width="3"/>
+  <text x="700" y="1048" text-anchor="middle" fill="#ffffff" font-size="25" font-weight="bold">Triagem geral resolve?</text>
+  <text x="700" y="1078" text-anchor="middle" fill="#f5d9ae" font-size="19">Sem exigir profundidade de especialidade</text>
+  <rect x="1030" y="1017" width="340" height="86" rx="18" fill="#2a2145" stroke="#5b3df0" stroke-width="2"/>
+  <text x="1200" y="1051" text-anchor="middle" fill="#ffffff" font-size="20" font-weight="bold">SIM — RESPONDE DIRETO</text>
+  <text x="1200" y="1077" text-anchor="middle" fill="#cfc4f5" font-size="15">saude-master responde só a triagem geral</text>
+  <line x1="990" y1="1060" x2="1018" y2="1060" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="1030,1060 1012,1050 1012,1070" fill="#8f7bf0"/>
+  <path d="M1200 1103 L1200 1520 L712 1520" stroke="#8f7bf0" stroke-width="3" fill="none" stroke-dasharray="8 7"/>
+  <text x="722" y="1178" fill="#b9a8e8" font-size="20" font-weight="bold">NÃO — DELEGA</text>
+  <line x1="700" y1="1144" x2="700" y2="1176" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,1188 690,1170 710,1170" fill="#8f7bf0"/>
+
+  <!-- Especialistas -->
+  <text x="700" y="1224" text-anchor="middle" fill="#7fd8c9" font-size="21" font-style="italic">3. ESPECIALISTAS DA BANCA — em paralelo, via Agent, um por especialidade envolvida</text>
+  <rect x="30" y="1240" width="213" height="76" rx="14" fill="#2a2145" stroke="#0e9f8a" stroke-width="2"/>
+  <text x="136" y="1272" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="bold">Cardiologista</text>
+  <text x="136" y="1296" text-anchor="middle" fill="#cfc4f5" font-size="14">saude-cardiologista</text>
+  <rect x="255" y="1240" width="213" height="76" rx="14" fill="#2a2145" stroke="#0e9f8a" stroke-width="2"/>
+  <text x="361" y="1272" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="bold">Nutrólogo</text>
+  <text x="361" y="1296" text-anchor="middle" fill="#cfc4f5" font-size="14">saude-nutrologo</text>
+  <rect x="480" y="1240" width="213" height="76" rx="14" fill="#2a2145" stroke="#0e9f8a" stroke-width="2"/>
+  <text x="586" y="1272" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="bold">Endocrinologista</text>
+  <text x="586" y="1296" text-anchor="middle" fill="#cfc4f5" font-size="14">saude-endocrinologista</text>
+  <rect x="705" y="1240" width="213" height="76" rx="14" fill="#2a2145" stroke="#0e9f8a" stroke-width="2"/>
+  <text x="811" y="1272" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="bold">Preparador Físico</text>
+  <text x="811" y="1296" text-anchor="middle" fill="#cfc4f5" font-size="14">saude-preparador-fisico</text>
+  <rect x="930" y="1240" width="213" height="76" rx="14" fill="#2a2145" stroke="#0e9f8a" stroke-width="2"/>
+  <text x="1036" y="1272" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="bold">Psicólogo Esportivo</text>
+  <text x="1036" y="1296" text-anchor="middle" fill="#cfc4f5" font-size="14">saude-psicologo-esportivo</text>
+  <rect x="1155" y="1240" width="213" height="76" rx="14" fill="#2a2145" stroke="#0e9f8a" stroke-width="2"/>
+  <text x="1261" y="1272" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="bold">Ortopedista</text>
+  <text x="1261" y="1296" text-anchor="middle" fill="#cfc4f5" font-size="14">saude-ortopedista</text>
+  <rect x="30" y="1328" width="213" height="76" rx="14" fill="#2a2145" stroke="#0e9f8a" stroke-width="2"/>
+  <text x="136" y="1360" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="bold">Fisioterapeuta</text>
+  <text x="136" y="1384" text-anchor="middle" fill="#cfc4f5" font-size="14">saude-fisioterapeuta</text>
+  <rect x="255" y="1328" width="213" height="76" rx="14" fill="#2a2145" stroke="#0e9f8a" stroke-width="2"/>
+  <text x="361" y="1360" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="bold">Urologista</text>
+  <text x="361" y="1384" text-anchor="middle" fill="#cfc4f5" font-size="14">saude-urologista</text>
+  <rect x="480" y="1328" width="213" height="76" rx="14" fill="#2a2145" stroke="#0e9f8a" stroke-width="2"/>
+  <text x="586" y="1360" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="bold">Psiquiatra</text>
+  <text x="586" y="1384" text-anchor="middle" fill="#cfc4f5" font-size="14">saude-psiquiatra</text>
+  <rect x="705" y="1328" width="213" height="76" rx="14" fill="#2a2145" stroke="#0e9f8a" stroke-width="2"/>
+  <text x="811" y="1360" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="bold">Gastroenterologista</text>
+  <text x="811" y="1384" text-anchor="middle" fill="#cfc4f5" font-size="14">saude-gastroenterologista</text>
+  <rect x="930" y="1328" width="213" height="76" rx="14" fill="#2a2145" stroke="#0e9f8a" stroke-width="2"/>
+  <text x="1036" y="1360" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="bold">Clínico Geral</text>
+  <text x="1036" y="1384" text-anchor="middle" fill="#cfc4f5" font-size="14">saude-clinico-geral</text>
+  <rect x="1155" y="1328" width="213" height="76" rx="14" fill="#2a2145" stroke="#0e9f8a" stroke-width="2"/>
+  <text x="1261" y="1360" text-anchor="middle" fill="#ffffff" font-size="19" font-weight="bold">Medicina Esportiva</text>
+  <text x="1261" y="1384" text-anchor="middle" fill="#cfc4f5" font-size="14">saude-medicina-esportiva</text>
+  <path d="M136 1404 L136 1428 M1261 1404 L1261 1428 M136 1428 L1261 1428" stroke="#3ec9b2" stroke-width="4" fill="none"/>
+  <line x1="700" y1="1428" x2="700" y2="1444" stroke="#3ec9b2" stroke-width="4"/>
+  <polygon points="700,1456 690,1438 710,1438" fill="#3ec9b2"/>
+
+  <!-- Sintese -->
+  <rect x="350" y="1462" width="700" height="96" rx="18" fill="#5b3df0"/>
+  <text x="700" y="1498" text-anchor="middle" fill="#ffffff" font-size="27" font-weight="bold">4. SÍNTESE COORDENADA — saude-master</text>
+  <text x="700" y="1526" text-anchor="middle" fill="#e6defc" font-size="18">Consensos, divergências e riscos agregados dos pareceres</text>
+  <text x="700" y="1548" text-anchor="middle" fill="#e6defc" font-size="18">Prioridade real de ação: o que é urgente e o que pode esperar</text>
+  <line x1="700" y1="1558" x2="700" y2="1584" stroke="#8f7bf0" stroke-width="4"/>
+  <polygon points="700,1596 690,1578 710,1578" fill="#8f7bf0"/>
+
+  <!-- Final -->
+  <rect x="400" y="1602" width="600" height="96" rx="18" fill="#0e9f8a"/>
+  <text x="700" y="1638" text-anchor="middle" fill="#ffffff" font-size="27" font-weight="bold">5. RECOMENDAÇÃO FINAL</text>
+  <text x="700" y="1666" text-anchor="middle" fill="#dffaf3" font-size="18">Próximos passos concretos: exame a repetir, especialista</text>
+  <text x="700" y="1688" text-anchor="middle" fill="#dffaf3" font-size="18">humano a procurar, ajuste de treino ou dieta</text>
+
+  <!-- Guard rails -->
+  <rect x="110" y="1730" width="1180" height="88" rx="18" fill="#1d1830" stroke="#8f7bf0" stroke-width="2" stroke-dasharray="12 8"/>
+  <text x="700" y="1758" text-anchor="middle" fill="#ffffff" font-size="21" font-weight="bold">GUARD RAILS — TRANSVERSAIS (todas as etapas)</text>
+  <text x="700" y="1784" text-anchor="middle" fill="#cfc4f5" font-size="17">Não substitui médico · sem diagnóstico definitivo · nenhum parecer inventado</text>
+  <text x="700" y="1806" text-anchor="middle" fill="#cfc4f5" font-size="17">em nome de especialista · medicina esportiva nunca orienta uso/dose</text>
+
+  <text x="700" y="1858" text-anchor="middle" fill="#6f639f" font-size="19">Squad Saúde — triar, coordenar e sintetizar · saude-master + 12 especialistas + health-performance-board</text>
+</svg>
