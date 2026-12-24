@@ -50,6 +50,46 @@ As skills abaixo **não estão neste repositório** (são públicas nos projetos
 - **better-auth**, **impeccable** (pbakaus), **last30days**, **osv-ui**, **caveman**, **Archify**, **claude-api**, **humanizer**
 - **Built-ins de plataforma**: Hermes (Nous Research), Codex CLI (OpenAI)
 
+## Fluxogramas das squads
+
+O fluxo de trabalho de cada squad/agrupamento de agentes deste repositório, em imagem (SVG) e em Mermaid (`.mmd`):
+
+### Product Squad (dev)
+
+![Fluxograma da Product Squad](agents/dev/product-squad/fluxograma/fluxograma-product-squad.svg)
+
+[Mermaid (.mmd)](agents/dev/product-squad/fluxograma/fluxograma-product-squad.mmd) · [README da squad](agents/dev/product-squad/README.md)
+
+### Dev Squad (dev)
+
+![Fluxograma da Dev Squad](agents/dev/dev-squad/fluxograma/fluxograma-dev-squad.svg)
+
+[Mermaid (.mmd)](agents/dev/dev-squad/fluxograma/fluxograma-dev-squad.mmd) · [README da squad](agents/dev/dev-squad/README.md)
+
+### Squad de Arquitetura (dev)
+
+![Fluxograma da Squad de Arquitetura](agents/dev/squad-arquitetura/fluxograma/fluxograma-squad-arquitetura.svg)
+
+[Mermaid (.mmd)](agents/dev/squad-arquitetura/fluxograma/fluxograma-squad-arquitetura.mmd) · [README da squad](agents/dev/squad-arquitetura/README.md)
+
+### Banca Advisory (dev)
+
+![Fluxograma da Banca Advisory](agents/dev/banca-advisory/fluxograma/fluxograma-banca-advisory.svg)
+
+[Mermaid (.mmd)](agents/dev/banca-advisory/fluxograma/fluxograma-banca-advisory.mmd) · [README da squad](agents/dev/banca-advisory/README.md)
+
+### Squad Jurídica (juridico)
+
+![Fluxograma da Squad Jurídica](agents/juridico/squad-juridica/fluxograma/fluxograma-squad-juridica.svg)
+
+[Mermaid (.mmd)](agents/juridico/squad-juridica/fluxograma/fluxograma-squad-juridica.mmd) · [README da squad](agents/juridico/squad-juridica/README.md)
+
+### Squad Saúde (saude)
+
+![Fluxograma da Squad Saúde](agents/saude/squad-saude/fluxograma/fluxograma-squad-saude.svg)
+
+[Mermaid (.mmd)](agents/saude/squad-saude/fluxograma/fluxograma-squad-saude.mmd) · [README da squad](agents/saude/squad-saude/README.md)
+
 ## Licença
 
 Uso livre para fins pessoais e educacionais.
